@@ -1,0 +1,8 @@
+local-build/
+evidence/
+private/
+node_modules/
+*.sqlite*
+.env*
+
+.DS_Store

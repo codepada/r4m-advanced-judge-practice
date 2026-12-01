@@ -1,0 +1,23 @@
+{
+  "phase": "PRACTICE-04",
+  "date": "2026-12-02",
+  "ownerAcceptance": "PASS",
+  "basis": "Owner explicitly confirmed local practice website works correctly",
+  "practicePasswordChange": {
+    "new": "1234",
+    "previousRejected": "PRACTICE",
+    "scope": [
+      "rma",
+      "rmb",
+      "rmc",
+      "rmd",
+      "rme",
+      "rmf",
+      "rmg",
+      "rmh"
+    ],
+    "security": "Public practice convenience code; not production authentication"
+  },
+  "publicationAuthorized": true,
+  "publicationScope": "PRACTICE-05: synthetic names and approved assets only"
+}

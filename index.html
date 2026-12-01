@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+ <title>R4M Advanced Judge Practice — Not Official</title>
+ <link rel="stylesheet" href="./practice/host.css">
+</head>
+<body>
+ <iframe title="R4M Advanced practice Judge" sandbox="allow-scripts allow-same-origin allow-modals" referrerpolicy="no-referrer"></iframe>
+ <button id="practiceTools" aria-label="Reset Practice — PRACTICE MODE — NOT OFFICIAL" title="Open Reset Practice"><span>PRACTICE MODE — NOT OFFICIAL</span></button>
+ <dialog aria-labelledby="resetTitle">
+  <h2 id="resetTitle">Reset Practice</h2>
+  <p>This is a practice simulation. No official score is submitted.</p>
+  <p>Clear scores, drafts, signatures and practice progress in this tab only?</p>
+  <button id="cancelReset" autofocus>Keep practicing</button>
+  <button id="confirmReset">Reset Practice</button>
+ </dialog>
+ <script type="module" src="./practice/host.js"></script>
+</body>
+</html>

@@ -1,0 +1,2110 @@
+{
+  "synthetic": true,
+  "competition": {
+    "id": "practice-competition",
+    "eventId": "practice-event",
+    "moduleId": "r4m-advanced",
+    "name": "R4M Advanced",
+    "ruleVersion": "R4M_ADVANCED_2027_V1",
+    "settings": {
+      "enabledMissions": [
+        "M2",
+        "M4",
+        "M7",
+        "M9",
+        "M11"
+      ],
+      "inspectionEnabled": false,
+      "inspectionRevision": 1,
+      "judgeXEnabled": false,
+      "judgeXRevision": 1
+    }
+  },
+  "categories": [
+    {
+      "id": "practice-category-0",
+      "competitionId": "practice-competition",
+      "code": "Elementary",
+      "displayName": "Elementary",
+      "sortOrder": 0,
+      "active": true
+    },
+    {
+      "id": "practice-category-1",
+      "competitionId": "practice-competition",
+      "code": "Junior High School",
+      "displayName": "Junior High School",
+      "sortOrder": 1,
+      "active": true
+    },
+    {
+      "id": "practice-category-2",
+      "competitionId": "practice-competition",
+      "code": "Senior High School",
+      "displayName": "Senior High School",
+      "sortOrder": 2,
+      "active": true
+    }
+  ],
+  "teams": [
+    {
+      "id": "practice-team-A-01",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-0",
+      "category": "Elementary",
+      "teamNumber": "",
+      "name": "Fictional A01 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA101",
+        "competitionField": "A",
+        "schoolName": "โรงเรียนสมมติ A01 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 1
+      }
+    },
+    {
+      "id": "practice-team-B-01",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-0",
+      "category": "Elementary",
+      "teamNumber": "",
+      "name": "Fictional B01 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA102",
+        "competitionField": "B",
+        "schoolName": "โรงเรียนสมมติ B01 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 12
+      }
+    },
+    {
+      "id": "practice-team-C-01",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-0",
+      "category": "Elementary",
+      "teamNumber": "",
+      "name": "Fictional C01 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA103",
+        "competitionField": "C",
+        "schoolName": "โรงเรียนสมมติ C01 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 23
+      }
+    },
+    {
+      "id": "practice-team-D-01",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-0",
+      "category": "Elementary",
+      "teamNumber": "",
+      "name": "Fictional D01 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA104",
+        "competitionField": "D",
+        "schoolName": "โรงเรียนสมมติ D01 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 34
+      }
+    },
+    {
+      "id": "practice-team-E-01",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-0",
+      "category": "Elementary",
+      "teamNumber": "",
+      "name": "Fictional E01 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA105",
+        "competitionField": "E",
+        "schoolName": "โรงเรียนสมมติ E01 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 45
+      }
+    },
+    {
+      "id": "practice-team-F-01",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-0",
+      "category": "Elementary",
+      "teamNumber": "",
+      "name": "Fictional F01 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA106",
+        "competitionField": "F",
+        "schoolName": "โรงเรียนสมมติ F01 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 56
+      }
+    },
+    {
+      "id": "practice-team-G-01",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-0",
+      "category": "Elementary",
+      "teamNumber": "",
+      "name": "Fictional G01 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA107",
+        "competitionField": "G",
+        "schoolName": "โรงเรียนสมมติ G01 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 67
+      }
+    },
+    {
+      "id": "practice-team-H-01",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-0",
+      "category": "Elementary",
+      "teamNumber": "",
+      "name": "Fictional H01 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA108",
+        "competitionField": "H",
+        "schoolName": "โรงเรียนสมมติ H01 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 77
+      }
+    },
+    {
+      "id": "practice-team-A-02",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-0",
+      "category": "Elementary",
+      "teamNumber": "",
+      "name": "Fictional A02 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA109",
+        "competitionField": "A",
+        "schoolName": "โรงเรียนสมมติ A02 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 2
+      }
+    },
+    {
+      "id": "practice-team-B-02",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-0",
+      "category": "Elementary",
+      "teamNumber": "",
+      "name": "Fictional B02 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA110",
+        "competitionField": "B",
+        "schoolName": "โรงเรียนสมมติ B02 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 13
+      }
+    },
+    {
+      "id": "practice-team-C-02",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-0",
+      "category": "Elementary",
+      "teamNumber": "",
+      "name": "Fictional C02 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA111",
+        "competitionField": "C",
+        "schoolName": "โรงเรียนสมมติ C02 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 24
+      }
+    },
+    {
+      "id": "practice-team-D-02",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-0",
+      "category": "Elementary",
+      "teamNumber": "",
+      "name": "Fictional D02 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA112",
+        "competitionField": "D",
+        "schoolName": "โรงเรียนสมมติ D02 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 35
+      }
+    },
+    {
+      "id": "practice-team-E-02",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional E02 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA201",
+        "competitionField": "E",
+        "schoolName": "โรงเรียนสมมติ E02 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 46
+      }
+    },
+    {
+      "id": "practice-team-F-02",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional F02 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA202",
+        "competitionField": "F",
+        "schoolName": "โรงเรียนสมมติ F02 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 57
+      }
+    },
+    {
+      "id": "practice-team-G-02",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional G02 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA203",
+        "competitionField": "G",
+        "schoolName": "โรงเรียนสมมติ G02 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 68
+      }
+    },
+    {
+      "id": "practice-team-H-02",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional H02 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA204",
+        "competitionField": "H",
+        "schoolName": "โรงเรียนสมมติ H02 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 78
+      }
+    },
+    {
+      "id": "practice-team-A-03",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional A03 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA205",
+        "competitionField": "A",
+        "schoolName": "โรงเรียนสมมติ A03 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 3
+      }
+    },
+    {
+      "id": "practice-team-B-03",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional B03 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA206",
+        "competitionField": "B",
+        "schoolName": "โรงเรียนสมมติ B03 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 14
+      }
+    },
+    {
+      "id": "practice-team-C-03",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional C03 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA207",
+        "competitionField": "C",
+        "schoolName": "โรงเรียนสมมติ C03 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 25
+      }
+    },
+    {
+      "id": "practice-team-D-03",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional D03 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA208",
+        "competitionField": "D",
+        "schoolName": "โรงเรียนสมมติ D03 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 36
+      }
+    },
+    {
+      "id": "practice-team-E-03",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional E03 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA209",
+        "competitionField": "E",
+        "schoolName": "โรงเรียนสมมติ E03 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 47
+      }
+    },
+    {
+      "id": "practice-team-F-03",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional F03 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA210",
+        "competitionField": "F",
+        "schoolName": "โรงเรียนสมมติ F03 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 58
+      }
+    },
+    {
+      "id": "practice-team-G-03",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional G03 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA211",
+        "competitionField": "G",
+        "schoolName": "โรงเรียนสมมติ G03 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 69
+      }
+    },
+    {
+      "id": "practice-team-H-03",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional H03 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA212",
+        "competitionField": "H",
+        "schoolName": "โรงเรียนสมมติ H03 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 79
+      }
+    },
+    {
+      "id": "practice-team-A-04",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional A04 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA213",
+        "competitionField": "A",
+        "schoolName": "โรงเรียนสมมติ A04 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 4
+      }
+    },
+    {
+      "id": "practice-team-B-04",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional B04 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA214",
+        "competitionField": "B",
+        "schoolName": "โรงเรียนสมมติ B04 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 15
+      }
+    },
+    {
+      "id": "practice-team-C-04",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional C04 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA215",
+        "competitionField": "C",
+        "schoolName": "โรงเรียนสมมติ C04 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 26
+      }
+    },
+    {
+      "id": "practice-team-D-04",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional D04 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA216",
+        "competitionField": "D",
+        "schoolName": "โรงเรียนสมมติ D04 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 37
+      }
+    },
+    {
+      "id": "practice-team-E-04",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional E04 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA217",
+        "competitionField": "E",
+        "schoolName": "โรงเรียนสมมติ E04 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 48
+      }
+    },
+    {
+      "id": "practice-team-F-04",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional F04 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA218",
+        "competitionField": "F",
+        "schoolName": "โรงเรียนสมมติ F04 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 59
+      }
+    },
+    {
+      "id": "practice-team-G-04",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional G04 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA219",
+        "competitionField": "G",
+        "schoolName": "โรงเรียนสมมติ G04 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 70
+      }
+    },
+    {
+      "id": "practice-team-H-04",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional H04 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA220",
+        "competitionField": "H",
+        "schoolName": "โรงเรียนสมมติ H04 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 80
+      }
+    },
+    {
+      "id": "practice-team-A-05",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional A05 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA221",
+        "competitionField": "A",
+        "schoolName": "โรงเรียนสมมติ A05 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 5
+      }
+    },
+    {
+      "id": "practice-team-B-05",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional B05 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA222",
+        "competitionField": "B",
+        "schoolName": "โรงเรียนสมมติ B05 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 16
+      }
+    },
+    {
+      "id": "practice-team-C-05",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional C05 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA223",
+        "competitionField": "C",
+        "schoolName": "โรงเรียนสมมติ C05 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 27
+      }
+    },
+    {
+      "id": "practice-team-D-05",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional D05 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA224",
+        "competitionField": "D",
+        "schoolName": "โรงเรียนสมมติ D05 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 38
+      }
+    },
+    {
+      "id": "practice-team-E-05",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional E05 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA225",
+        "competitionField": "E",
+        "schoolName": "โรงเรียนสมมติ E05 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 49
+      }
+    },
+    {
+      "id": "practice-team-F-05",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional F05 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA226",
+        "competitionField": "F",
+        "schoolName": "โรงเรียนสมมติ F05 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 60
+      }
+    },
+    {
+      "id": "practice-team-G-05",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional G05 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA227",
+        "competitionField": "G",
+        "schoolName": "โรงเรียนสมมติ G05 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 71
+      }
+    },
+    {
+      "id": "practice-team-H-05",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional H05 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA228",
+        "competitionField": "H",
+        "schoolName": "โรงเรียนสมมติ H05 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 81
+      }
+    },
+    {
+      "id": "practice-team-A-06",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional A06 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA229",
+        "competitionField": "A",
+        "schoolName": "โรงเรียนสมมติ A06 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 6
+      }
+    },
+    {
+      "id": "practice-team-B-06",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional B06 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA230",
+        "competitionField": "B",
+        "schoolName": "โรงเรียนสมมติ B06 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 17
+      }
+    },
+    {
+      "id": "practice-team-C-06",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional C06 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA231",
+        "competitionField": "C",
+        "schoolName": "โรงเรียนสมมติ C06 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 28
+      }
+    },
+    {
+      "id": "practice-team-D-06",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional D06 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA232",
+        "competitionField": "D",
+        "schoolName": "โรงเรียนสมมติ D06 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 39
+      }
+    },
+    {
+      "id": "practice-team-E-06",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional E06 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA233",
+        "competitionField": "E",
+        "schoolName": "โรงเรียนสมมติ E06 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 50
+      }
+    },
+    {
+      "id": "practice-team-F-06",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional F06 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA234",
+        "competitionField": "F",
+        "schoolName": "โรงเรียนสมมติ F06 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 61
+      }
+    },
+    {
+      "id": "practice-team-G-06",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-1",
+      "category": "Junior High School",
+      "teamNumber": "",
+      "name": "Fictional G06 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA235",
+        "competitionField": "G",
+        "schoolName": "โรงเรียนสมมติ G06 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 72
+      }
+    },
+    {
+      "id": "practice-team-H-06",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional H06 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA301",
+        "competitionField": "H",
+        "schoolName": "โรงเรียนสมมติ H06 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 82
+      }
+    },
+    {
+      "id": "practice-team-A-07",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional A07 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA302",
+        "competitionField": "A",
+        "schoolName": "โรงเรียนสมมติ A07 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 7
+      }
+    },
+    {
+      "id": "practice-team-B-07",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional B07 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA303",
+        "competitionField": "B",
+        "schoolName": "โรงเรียนสมมติ B07 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 18
+      }
+    },
+    {
+      "id": "practice-team-C-07",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional C07 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA304",
+        "competitionField": "C",
+        "schoolName": "โรงเรียนสมมติ C07 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 29
+      }
+    },
+    {
+      "id": "practice-team-D-07",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional D07 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA305",
+        "competitionField": "D",
+        "schoolName": "โรงเรียนสมมติ D07 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 40
+      }
+    },
+    {
+      "id": "practice-team-E-07",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional E07 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA306",
+        "competitionField": "E",
+        "schoolName": "โรงเรียนสมมติ E07 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 51
+      }
+    },
+    {
+      "id": "practice-team-F-07",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional F07 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA307",
+        "competitionField": "F",
+        "schoolName": "โรงเรียนสมมติ F07 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 62
+      }
+    },
+    {
+      "id": "practice-team-G-07",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional G07 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA308",
+        "competitionField": "G",
+        "schoolName": "โรงเรียนสมมติ G07 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 73
+      }
+    },
+    {
+      "id": "practice-team-H-07",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional H07 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA309",
+        "competitionField": "H",
+        "schoolName": "โรงเรียนสมมติ H07 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 83
+      }
+    },
+    {
+      "id": "practice-team-A-08",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional A08 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA310",
+        "competitionField": "A",
+        "schoolName": "โรงเรียนสมมติ A08 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 8
+      }
+    },
+    {
+      "id": "practice-team-B-08",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional B08 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA311",
+        "competitionField": "B",
+        "schoolName": "โรงเรียนสมมติ B08 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 19
+      }
+    },
+    {
+      "id": "practice-team-C-08",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional C08 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA312",
+        "competitionField": "C",
+        "schoolName": "โรงเรียนสมมติ C08 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 30
+      }
+    },
+    {
+      "id": "practice-team-D-08",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional D08 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA313",
+        "competitionField": "D",
+        "schoolName": "โรงเรียนสมมติ D08 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 41
+      }
+    },
+    {
+      "id": "practice-team-E-08",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional E08 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA314",
+        "competitionField": "E",
+        "schoolName": "โรงเรียนสมมติ E08 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 52
+      }
+    },
+    {
+      "id": "practice-team-F-08",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional F08 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA315",
+        "competitionField": "F",
+        "schoolName": "โรงเรียนสมมติ F08 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 63
+      }
+    },
+    {
+      "id": "practice-team-G-08",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional G08 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA316",
+        "competitionField": "G",
+        "schoolName": "โรงเรียนสมมติ G08 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 74
+      }
+    },
+    {
+      "id": "practice-team-H-08",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional H08 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA317",
+        "competitionField": "H",
+        "schoolName": "โรงเรียนสมมติ H08 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 84
+      }
+    },
+    {
+      "id": "practice-team-A-09",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional A09 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA318",
+        "competitionField": "A",
+        "schoolName": "โรงเรียนสมมติ A09 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 9
+      }
+    },
+    {
+      "id": "practice-team-B-09",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional B09 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA319",
+        "competitionField": "B",
+        "schoolName": "โรงเรียนสมมติ B09 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 20
+      }
+    },
+    {
+      "id": "practice-team-C-09",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional C09 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA320",
+        "competitionField": "C",
+        "schoolName": "โรงเรียนสมมติ C09 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 31
+      }
+    },
+    {
+      "id": "practice-team-D-09",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional D09 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA321",
+        "competitionField": "D",
+        "schoolName": "โรงเรียนสมมติ D09 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 42
+      }
+    },
+    {
+      "id": "practice-team-E-09",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional E09 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA322",
+        "competitionField": "E",
+        "schoolName": "โรงเรียนสมมติ E09 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 53
+      }
+    },
+    {
+      "id": "practice-team-F-09",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional F09 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA323",
+        "competitionField": "F",
+        "schoolName": "โรงเรียนสมมติ F09 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 64
+      }
+    },
+    {
+      "id": "practice-team-G-09",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional G09 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA324",
+        "competitionField": "G",
+        "schoolName": "โรงเรียนสมมติ G09 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 75
+      }
+    },
+    {
+      "id": "practice-team-H-09",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional H09 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA325",
+        "competitionField": "H",
+        "schoolName": "โรงเรียนสมมติ H09 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 85
+      }
+    },
+    {
+      "id": "practice-team-A-10",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional A10 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA326",
+        "competitionField": "A",
+        "schoolName": "โรงเรียนสมมติ A10 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 10
+      }
+    },
+    {
+      "id": "practice-team-B-10",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional B10 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA327",
+        "competitionField": "B",
+        "schoolName": "โรงเรียนสมมติ B10 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 21
+      }
+    },
+    {
+      "id": "practice-team-C-10",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional C10 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA328",
+        "competitionField": "C",
+        "schoolName": "โรงเรียนสมมติ C10 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 32
+      }
+    },
+    {
+      "id": "practice-team-D-10",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional D10 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA329",
+        "competitionField": "D",
+        "schoolName": "โรงเรียนสมมติ D10 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 43
+      }
+    },
+    {
+      "id": "practice-team-E-10",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional E10 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA330",
+        "competitionField": "E",
+        "schoolName": "โรงเรียนสมมติ E10 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 54
+      }
+    },
+    {
+      "id": "practice-team-F-10",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional F10 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA331",
+        "competitionField": "F",
+        "schoolName": "โรงเรียนสมมติ F10 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 65
+      }
+    },
+    {
+      "id": "practice-team-G-10",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional G10 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA332",
+        "competitionField": "G",
+        "schoolName": "โรงเรียนสมมติ G10 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 76
+      }
+    },
+    {
+      "id": "practice-team-H-10",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional H10 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA333",
+        "competitionField": "H",
+        "schoolName": "โรงเรียนสมมติ H10 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 86
+      }
+    },
+    {
+      "id": "practice-team-A-11",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional A11 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA334",
+        "competitionField": "A",
+        "schoolName": "โรงเรียนสมมติ A11 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 11
+      }
+    },
+    {
+      "id": "practice-team-B-11",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional B11 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA335",
+        "competitionField": "B",
+        "schoolName": "โรงเรียนสมมติ B11 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 22
+      }
+    },
+    {
+      "id": "practice-team-C-11",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional C11 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA336",
+        "competitionField": "C",
+        "schoolName": "โรงเรียนสมมติ C11 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 33
+      }
+    },
+    {
+      "id": "practice-team-D-11",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional D11 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA337",
+        "competitionField": "D",
+        "schoolName": "โรงเรียนสมมติ D11 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 44
+      }
+    },
+    {
+      "id": "practice-team-E-11",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional E11 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA338",
+        "competitionField": "E",
+        "schoolName": "โรงเรียนสมมติ E11 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 55
+      }
+    },
+    {
+      "id": "practice-team-F-11",
+      "eventId": "practice-event",
+      "competitionId": "practice-competition",
+      "categoryId": "practice-category-2",
+      "category": "Senior High School",
+      "teamNumber": "",
+      "name": "Fictional F11 Robotics Team — ชื่อทีมสมมติสำหรับฝึกการให้คะแนน",
+      "country": "THAILAND",
+      "active": true,
+      "status": "NOT_STARTED",
+      "metadata": {
+        "tableNumber": "RA339",
+        "competitionField": "F",
+        "schoolName": "โรงเรียนสมมติ F11 สำหรับฝึกซ้อมเท่านั้น",
+        "r4mRegistration": {
+          "version": 1,
+          "generatedTeamNumber": true
+        },
+        "importOrder": 66
+      }
+    }
+  ],
+  "judges": [
+    {
+      "judgeId": "rma",
+      "id": "practice-judge-A",
+      "displayName": "Practice Judge A",
+      "teamIds": [
+        "practice-team-A-01",
+        "practice-team-A-02",
+        "practice-team-A-03",
+        "practice-team-A-04",
+        "practice-team-A-05",
+        "practice-team-A-06",
+        "practice-team-A-07",
+        "practice-team-A-08",
+        "practice-team-A-09",
+        "practice-team-A-10",
+        "practice-team-A-11"
+      ],
+      "area": "A"
+    },
+    {
+      "judgeId": "rmb",
+      "id": "practice-judge-B",
+      "displayName": "Practice Judge B",
+      "teamIds": [
+        "practice-team-B-01",
+        "practice-team-B-02",
+        "practice-team-B-03",
+        "practice-team-B-04",
+        "practice-team-B-05",
+        "practice-team-B-06",
+        "practice-team-B-07",
+        "practice-team-B-08",
+        "practice-team-B-09",
+        "practice-team-B-10",
+        "practice-team-B-11"
+      ],
+      "area": "B"
+    },
+    {
+      "judgeId": "rmc",
+      "id": "practice-judge-C",
+      "displayName": "Practice Judge C",
+      "teamIds": [
+        "practice-team-C-01",
+        "practice-team-C-02",
+        "practice-team-C-03",
+        "practice-team-C-04",
+        "practice-team-C-05",
+        "practice-team-C-06",
+        "practice-team-C-07",
+        "practice-team-C-08",
+        "practice-team-C-09",
+        "practice-team-C-10",
+        "practice-team-C-11"
+      ],
+      "area": "C"
+    },
+    {
+      "judgeId": "rmd",
+      "id": "practice-judge-D",
+      "displayName": "Practice Judge D",
+      "teamIds": [
+        "practice-team-D-01",
+        "practice-team-D-02",
+        "practice-team-D-03",
+        "practice-team-D-04",
+        "practice-team-D-05",
+        "practice-team-D-06",
+        "practice-team-D-07",
+        "practice-team-D-08",
+        "practice-team-D-09",
+        "practice-team-D-10",
+        "practice-team-D-11"
+      ],
+      "area": "D"
+    },
+    {
+      "judgeId": "rme",
+      "id": "practice-judge-E",
+      "displayName": "Practice Judge E",
+      "teamIds": [
+        "practice-team-E-01",
+        "practice-team-E-02",
+        "practice-team-E-03",
+        "practice-team-E-04",
+        "practice-team-E-05",
+        "practice-team-E-06",
+        "practice-team-E-07",
+        "practice-team-E-08",
+        "practice-team-E-09",
+        "practice-team-E-10",
+        "practice-team-E-11"
+      ],
+      "area": "E"
+    },
+    {
+      "judgeId": "rmf",
+      "id": "practice-judge-F",
+      "displayName": "Practice Judge F",
+      "teamIds": [
+        "practice-team-F-01",
+        "practice-team-F-02",
+        "practice-team-F-03",
+        "practice-team-F-04",
+        "practice-team-F-05",
+        "practice-team-F-06",
+        "practice-team-F-07",
+        "practice-team-F-08",
+        "practice-team-F-09",
+        "practice-team-F-10",
+        "practice-team-F-11"
+      ],
+      "area": "F"
+    },
+    {
+      "judgeId": "rmg",
+      "id": "practice-judge-G",
+      "displayName": "Practice Judge G",
+      "teamIds": [
+        "practice-team-G-01",
+        "practice-team-G-02",
+        "practice-team-G-03",
+        "practice-team-G-04",
+        "practice-team-G-05",
+        "practice-team-G-06",
+        "practice-team-G-07",
+        "practice-team-G-08",
+        "practice-team-G-09",
+        "practice-team-G-10"
+      ],
+      "area": "G"
+    },
+    {
+      "judgeId": "rmh",
+      "id": "practice-judge-H",
+      "displayName": "Practice Judge H",
+      "teamIds": [
+        "practice-team-H-01",
+        "practice-team-H-02",
+        "practice-team-H-03",
+        "practice-team-H-04",
+        "practice-team-H-05",
+        "practice-team-H-06",
+        "practice-team-H-07",
+        "practice-team-H-08",
+        "practice-team-H-09",
+        "practice-team-H-10"
+      ],
+      "area": "H"
+    }
+  ],
+  "lottery": {
+    "mode": "FIXED",
+    "revision": 1,
+    "order": [
+      "RED",
+      "GREEN",
+      "BLUE",
+      "RED",
+      "GREEN",
+      "BLUE",
+      "RED",
+      "GREEN",
+      "BLUE"
+    ]
+  }
+}

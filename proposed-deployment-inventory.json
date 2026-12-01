@@ -1,0 +1,989 @@
+{
+  "publicationAuthorized": true,
+  "packageCreated": true,
+  "scope": "OWNER APPROVED PUBLIC SYNTHETIC BUILD",
+  "privateRealDataIncluded": false,
+  "fields": [
+    "fictional School/Team Names",
+    "owner-approved Table Numbers",
+    "categories",
+    "countries",
+    "areas",
+    "Judge IDs rma-rmh",
+    "synthetic IDs and resolved roster shape",
+    "fixed lottery order",
+    "Mission Control OFF/OFF settings"
+  ],
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "Independent practice implementation",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "index.html",
+      "bytes": 1299,
+      "sha256": "611ccb8598c1662c4094aaa401a37ca6884db118e92f0827b6a11bdf616f1801",
+      "source": "Independent practice implementation",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "licenses/PDFJS-LICENSE.txt",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "source": "Independent practice implementation",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "practice/bridge.js",
+      "bytes": 273,
+      "sha256": "ebb36d9bad90507e41908b81ea5d26ed7246d0cb0fbeaaeb867f6e54c6933f3b",
+      "source": "Independent practice implementation",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "practice/build-contract.json",
+      "bytes": 122,
+      "sha256": "3028fe0e93be4f7d51b76d0c9451f3c9736019af1eab1cd1e7cabc60a7c9acee",
+      "source": "Independent practice implementation",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "practice/hash.js",
+      "bytes": 3580,
+      "sha256": "653e3d00a4661a2600135cbb2cdfaf030903640492f16690d0867d30e2615d0e",
+      "source": "Independent practice implementation",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "practice/host.css",
+      "bytes": 775,
+      "sha256": "b35a77cc826f15896386c7ca7fa43acfe4d414c0e5a44c116cccb1101915c826",
+      "source": "Independent practice implementation",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "practice/host.js",
+      "bytes": 1170,
+      "sha256": "98b31329f044a187a48e70e11867e6189c51d62c53d7e13f695f1452bce16551",
+      "source": "Independent practice implementation",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "practice/runtime.js",
+      "bytes": 23644,
+      "sha256": "61367df36193a53c2db279fb33043102a1d6511177996a754e299a85e924e2cd",
+      "source": "Independent practice implementation",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "practice/settings.js",
+      "bytes": 130,
+      "sha256": "83e8d2d99d530686db9a11a4d07fab354f6296d49f0f6bd1ec8908514ae1910e",
+      "source": "Independent practice implementation",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "practice/synthetic-config.json",
+      "bytes": 75430,
+      "sha256": "d944e6d8f1de107feb8329694eb37e421da650ddb13f0bfea7e7cdb50e91499d",
+      "source": "Independent practice implementation",
+      "purpose": "Fictional 86-team, eight-Judge fixture",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.txt",
+      "bytes": 819,
+      "sha256": "8c383c1183507649acfc67c67a150dc6884f9f52401fdc1007ecb364d2840572",
+      "source": "Independent practice implementation",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/assets/backgrounds/admin/jrprogrammer_bg.png",
+      "bytes": 988037,
+      "sha256": "7d3c123e99d117c926ef141bd53fee6ecadd9b18de93c1df608db1479611afb4",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/assets/backgrounds/admin/jrprogrammer_bg.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/assets/r4m_logo.png",
+      "bytes": 31615,
+      "sha256": "6aa39bc0ba1947967667b50d9ce60a56cad53ec53c90450948572467d8f661f2",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/assets/r4m_logo.png",
+      "purpose": "Accepted branding",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/gm-basic/assets/logo_GM.png",
+      "bytes": 17152,
+      "sha256": "91491e51c17c272c4a88c879d74336542f490ea27227b5c990bd911245d8c6b6",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/gm-basic/assets/logo_GM.png",
+      "purpose": "Accepted branding",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/index.html",
+      "bytes": 1407,
+      "sha256": "58c98d7e0f856f1ffb2c89e538641d17203c96c24250846056dd5dc171f37753",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/index.html",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/judge/assignment-confirmation.js",
+      "bytes": 8343,
+      "sha256": "17bac874bcba2c01aaab8e9a7ae6ff54d76c0ba19cf78c888908ba79d35b7da8",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/judge/assignment-confirmation.js",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/login.js",
+      "bytes": 10844,
+      "sha256": "adb0db46aae293ee149e06520d943ffb209c7d848cbddfda0ace774a1ba479ac",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/login.js",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/backgrounds/r4m-bg.png",
+      "bytes": 880177,
+      "sha256": "127f60d833993c14b5d893c316741f80e41357da6d60c1751b4bb96a27001181",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/backgrounds/r4m-bg.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/backgrounds/README.md",
+      "bytes": 174,
+      "sha256": "1dce1eb1501420a5d44d2ab9a669bb4a435d0064d4701349f975aa593037c07f",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/backgrounds/README.md",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/info/info-m1.png",
+      "bytes": 708373,
+      "sha256": "6ddb95ba29004e1724421c1f2b9abd95a97af49531963375f4b04c1403b25d9b",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/info/info-m1.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/info/info-m10.png",
+      "bytes": 3224579,
+      "sha256": "36185adafb7cf8f123e5559fe29b72898f00daa6895b64e87ebefe2cdabbf2e1",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/info/info-m10.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/info/info-m11.png",
+      "bytes": 3744785,
+      "sha256": "28263e36ce8c2f7dc06b63829e784e091ee5f921f86152edf41e1aa635974250",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/info/info-m11.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/info/info-m2.png",
+      "bytes": 1195337,
+      "sha256": "36ddb80552d558e36a282d1c75c2bf6cf872ddf3aa86490f67a7113427a3549f",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/info/info-m2.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/info/info-m3.png",
+      "bytes": 1369254,
+      "sha256": "e2860d60eec59068b0d1e50b5a49c1060f7fcc0e2e0cfa38ecc2211671b94a6f",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/info/info-m3.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/info/info-m4.png",
+      "bytes": 1462502,
+      "sha256": "5ea2ac762d99fe0629010f0a44d62643e6885879df21ca172acda6b5af63d40a",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/info/info-m4.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/info/info-m5.png",
+      "bytes": 3723293,
+      "sha256": "44aff5980dd1f91a49e92213eeeb064bf1d85179d3a6e8970dd5e4ada8750518",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/info/info-m5.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/info/info-m6.png",
+      "bytes": 2937016,
+      "sha256": "d2c7a961c2f4bf0dbec37f1861e674d1a3cc201d4def3af0fc649760d012c138",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/info/info-m6.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/info/info-m7.png",
+      "bytes": 3250665,
+      "sha256": "fff60449f16633a5ed234e4c895c35d59a70fca09429dc4d665f21ef57fbbc9e",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/info/info-m7.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/info/info-m8.png",
+      "bytes": 3655790,
+      "sha256": "f32d552a1c3ed0208917eed4efcd8da36e024494afa21dac421ff75dab201afc",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/info/info-m8.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/info/info-m9.png",
+      "bytes": 3136426,
+      "sha256": "86c7af883ad9a7a22e9602e521f50f700a67e92cf0b2208aa69da9745090701c",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/info/info-m9.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/info/r4m.pdf",
+      "bytes": 2974740,
+      "sha256": "5e2db91bd599507723d4722daab8b57723c467a9a93daf0ea84108c2be43ff2d",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/info/r4m.pdf",
+      "purpose": "Existing optional R4M manual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M10-Malfunctioning-Gigo-Bikes.png",
+      "bytes": 25067,
+      "sha256": "23582e8a8f3b33822fda3d18c87c13915460d77226ff95b3c76c2c733692069b",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M10-Malfunctioning-Gigo-Bikes.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M10-Malfunctioning-Gigo-BikesFirst-FloorArea.png",
+      "bytes": 206610,
+      "sha256": "0b5d465e001b863159d7301e41944a9f18909e80f9ff19080eae9e50dd9fccd2",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M10-Malfunctioning-Gigo-BikesFirst-FloorArea.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M10-Malfunctioning-Gigo-BikesSecond-FloorArea.png",
+      "bytes": 155716,
+      "sha256": "7d0631dd6f3dc79d6e79d97f7c42ccb3c2352a1b1d8f7b10a33ff874c0c28890",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M10-Malfunctioning-Gigo-BikesSecond-FloorArea.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M11-Functional-Gigo-Bikes-Area.png",
+      "bytes": 54679,
+      "sha256": "495630e93a837f1854edce464430e4a2a89c65968e89a88479dba8bf96d29ae8",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M11-Functional-Gigo-Bikes-Area.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M11-Functional-Gigo-Bikes.png",
+      "bytes": 27274,
+      "sha256": "d9c0c17d698feeb23af77780656aac1be262a5895c3f5a5ce3eb53f2a25132c7",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M11-Functional-Gigo-Bikes.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M2-3car.png",
+      "bytes": 59900,
+      "sha256": "e4260c3f20641f549ee718a499140f62e35c620cca9137a3081281aa30afd843",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M2-3car.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M2-bluecar.png",
+      "bytes": 19602,
+      "sha256": "bd1a92a91431608382eb54952a13d702feb5abf935ad2853f438cf806a8781d9",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M2-bluecar.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M2-greencar.png",
+      "bytes": 19988,
+      "sha256": "397796d494c10881bebe52740bc5ff401a45c493812be188486b63253bb98055",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M2-greencar.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M2-I1-9Area.png",
+      "bytes": 129297,
+      "sha256": "a25a961e10ef1f669b4809bc6eb6f63f9d3746fa96edb9ef51a9ecc1e09ef82c",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M2-I1-9Area.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M2-I10-18Area.png",
+      "bytes": 100843,
+      "sha256": "fccab137cc0050879b1a56ab079613dbf332d9cc17127c44645fe3665a70467b",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M2-I10-18Area.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M2-I19-21Area.png",
+      "bytes": 156484,
+      "sha256": "4ff66995397fff5d2fe001bc7ab5840831368db166db13ff6dde278d47937e1b",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M2-I19-21Area.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M2-I22-24Area.png",
+      "bytes": 155277,
+      "sha256": "7dbd847018a4060008af2232c1f41c29a09ce1f4a09f12a75c6a15930d315246",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M2-I22-24Area.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M2-I25-27Area.png",
+      "bytes": 166852,
+      "sha256": "14a9b38a8520dfd999e681083c57901cd9dbb475bdbffd8d0eb60a04a4bb8ef5",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M2-I25-27Area.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M2-redcar.png",
+      "bytes": 19956,
+      "sha256": "aaef29344370f4e2284b9cf3a27fcce9a7bb3885268ab3e6a3533b62ca43e3e4",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M2-redcar.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M3-ambulances-First-floor.png",
+      "bytes": 75512,
+      "sha256": "b0b63dba2d85353e6592f21b06480e7923168c2b02768296dfd6bf11fee02355",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M3-ambulances-First-floor.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M3-ambulances.png",
+      "bytes": 20593,
+      "sha256": "745ffc53b376c451e9b3223113e367541e331153899cb56d933f30bd2ac9eca7",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M3-ambulances.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M3-Patient-First-floor.png",
+      "bytes": 75512,
+      "sha256": "b0b63dba2d85353e6592f21b06480e7923168c2b02768296dfd6bf11fee02355",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M3-Patient-First-floor.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M3-Patient-Second-floor.png",
+      "bytes": 73923,
+      "sha256": "d08d49fefe4939e203d1c9535cffd221267cfa17a48662765766929bb050e726",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M3-Patient-Second-floor.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M3-Patient.png",
+      "bytes": 10140,
+      "sha256": "e698210076b176cc580da69dc9aa0f08a97d336abadd7c5ff6a99737937d16c7",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M3-Patient.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M4-EV-Area.png",
+      "bytes": 40688,
+      "sha256": "129e7dbedd13f1bba8d2233c0749b8d24006dc3e2e431b54cea6a2e763204104",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M4-EV-Area.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M4-EVcar.png",
+      "bytes": 45956,
+      "sha256": "dfc7ad24881729d15fba64795e5d10daf566d00a7dc5d583152e41bb1ca5ee3d",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M4-EVcar.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M4-P1.png",
+      "bytes": 10189,
+      "sha256": "22ecc3844a0dd315b6a3f3dd9b3b182fbfb2b2bf1acfa376eb7e1dc415116a0c",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M4-P1.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M4-P2.png",
+      "bytes": 10194,
+      "sha256": "47e3ec7b87bffa914c5f4376b628b056f1c062eb919beca177db085c1becf1ab",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M4-P2.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M4-Passenger-Correctly-separated.png",
+      "bytes": 114400,
+      "sha256": "5396a77be8af77ef05e59bed9421e1bdd8c8f9166f5c7ba5f75126a5eacc6ceb",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M4-Passenger-Correctly-separated.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M4-Passenger-Not-Correctly-separated.png",
+      "bytes": 113070,
+      "sha256": "a6c5a16e72f7674d70408bf6e3000b766e15b9bff8fea11f0764fbb0f86f6851",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M4-Passenger-Not-Correctly-separated.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M5-Waste-Batteries-area.png",
+      "bytes": 175652,
+      "sha256": "7946d879792bb9c9fd1612090e6f5f0e8cda9cbdce2b4f4e538cfdd3505fc8c4",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M5-Waste-Batteries-area.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M5-Waste-Batteries.png",
+      "bytes": 17291,
+      "sha256": "5788eb49ab37c2df90a921487fbe6a4412be72f1e6c401f9d54f692901254bfd",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M5-Waste-Batteries.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M6-Beverage-Cartons-area.png",
+      "bytes": 175039,
+      "sha256": "6773a8ee7641884545e30a6c3031831b6f424d92fc13a4e4d3264dd2cafb7688",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M6-Beverage-Cartons-area.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M6-Beverage-Cartons.png",
+      "bytes": 8210,
+      "sha256": "33f352c2dd9e2094066891b7cbeea62c02b81f8613e7f0de7eed9e9a2c0a0f4b",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M6-Beverage-Cartons.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M7-Waste-Tires-area.png",
+      "bytes": 174521,
+      "sha256": "fd814164399edda9cfd4ce45b7012ba0793de9a0359e7d43372c2b9ffe6b5731",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M7-Waste-Tires-area.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M7-Waste-Tires.png",
+      "bytes": 31983,
+      "sha256": "ffd6cbc16b1b8ac156338650692e4256c1bd8430e97b73a5aba47e4b7e10de7c",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M7-Waste-Tires.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M8-PET-Bottles-area.png",
+      "bytes": 174966,
+      "sha256": "99bf2366a0f272ae632a5594069905e4a2109fdccc06dc9b7393b8b4cbef2bce",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M8-PET-Bottles-area.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M8-PET-Bottles.png",
+      "bytes": 9218,
+      "sha256": "3faefc2f2f40fed9798af066446c7816c0ac36b1b3344aaadf54cd82059c4e17",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M8-PET-Bottles.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M9-Recyclable-Paper-area.png",
+      "bytes": 177444,
+      "sha256": "b61a54eb9375a1ce1bcdc7a1c8d3c5c17f1e43639f2b7ffc0114d9e9b11b83fd",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M9-Recyclable-Paper-area.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission/M9-Recyclable-Paper.png",
+      "bytes": 14278,
+      "sha256": "9bab185609150c5825815a611e5732f18981124ddaf9f61dfa443b9c5047ea1f",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission/M9-Recyclable-Paper.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission10.png",
+      "bytes": 25067,
+      "sha256": "23582e8a8f3b33822fda3d18c87c13915460d77226ff95b3c76c2c733692069b",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission10.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission11.png",
+      "bytes": 27274,
+      "sha256": "d9c0c17d698feeb23af77780656aac1be262a5895c3f5a5ce3eb53f2a25132c7",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission11.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission2.png",
+      "bytes": 57900,
+      "sha256": "e44a3c60bab646e74ac8d03d64ac6ba09d4ab7daa6cc07fcc1670ca5c27196c7",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission2.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission3.png",
+      "bytes": 30963,
+      "sha256": "4f8db3fda79ec783197f81bf2cade4104442dadbfda0d6f3918c37dac7d40c93",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission3.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission4.png",
+      "bytes": 53821,
+      "sha256": "3494100180bf5b9c1cecf1a7e3be3440195bbdf5d677d2c116a46b4d305cc4cb",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission4.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission5.png",
+      "bytes": 16876,
+      "sha256": "736d66c5f03d8c0e816fb941326f4409dcfb7f560b9c59e6fdda4d401665c8f9",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission5.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission6.png",
+      "bytes": 7900,
+      "sha256": "8ceb833b45523771a93137a86b48488c764b71b834038de0945c022444b5177b",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission6.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission7.png",
+      "bytes": 31983,
+      "sha256": "ffd6cbc16b1b8ac156338650692e4256c1bd8430e97b73a5aba47e4b7e10de7c",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission7.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission8.png",
+      "bytes": 9218,
+      "sha256": "3faefc2f2f40fed9798af066446c7816c0ac36b1b3344aaadf54cd82059c4e17",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission8.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/assets/mission9.png",
+      "bytes": 14278,
+      "sha256": "9bab185609150c5825815a611e5732f18981124ddaf9f61dfa443b9c5047ea1f",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/assets/mission9.png",
+      "purpose": "Accepted Judge mission / info visual",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/judge/app.js",
+      "bytes": 295196,
+      "sha256": "7e190d8641db4a5452e7bcf58cb9292fa4aa5dd2347c6a6aabf8e15697a8f829",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/judge/app.js",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/judge/car-lottery-draft.js",
+      "bytes": 9866,
+      "sha256": "f61f0553e054c9738e0a1ecab99b28894bf53b18f86c9b1630d4e81f532b3862",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/judge/car-lottery-draft.js",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/judge/draft-lifecycle.js",
+      "bytes": 3517,
+      "sha256": "b1254e31318dd79135ca165645ddd6ad62f54334f16fcc476686c84b5f95106a",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/judge/draft-lifecycle.js",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/judge/index.html",
+      "bytes": 23179,
+      "sha256": "edcb1f4b1d7e1385e9346af5393a8c740b3f48c4e2fe83f7b61ba2e17aa51abc",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/judge/index.html",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/judge/official-edit.js",
+      "bytes": 8722,
+      "sha256": "e6a12ec34b55c7c6fd1ea3e5372974c6eb71a4ad936c1630337e504096403cbc",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/judge/official-edit.js",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/judge/review-guidance.js",
+      "bytes": 1089,
+      "sha256": "2309d36959432b2a1337ea35d64a33bad3e4e0a6e64207fd7401c96da1e1a351",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/judge/review-guidance.js",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/judge/style.css",
+      "bytes": 183865,
+      "sha256": "87dd627485b182130d8fa5e467e6a6ae9e32ef577d93a304919ece6b60d77d59",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/judge/style.css",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/judge/submission-recovery.js",
+      "bytes": 18610,
+      "sha256": "6f0a8aaae736f5e95d1d9570cba7a89bdc110ce4f330e7122df9910f61a17c71",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/judge/submission-recovery.js",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/lottery-authority.js",
+      "bytes": 4239,
+      "sha256": "5c1f85fc2bc011b2e26ebd39aadf54c2c39d7d223f104e1c19cf1c33f87580ec",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/lottery-authority.js",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/registration.css",
+      "bytes": 964,
+      "sha256": "0aacfc0e2d85c3e0ab677bd99d622c640f8172431f3f4ebe41316b3cd8c3aded",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/registration.css",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/registration.js",
+      "bytes": 5613,
+      "sha256": "d230facb873994582e8e48480008c674bbf9d4af31532deb4c64ce0be844cf47",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/registration.js",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/reset-generation.js",
+      "bytes": 3086,
+      "sha256": "c857f23eb830492c76a904565e1a22ef1d1605029ccc7121c4c5f6a4dc32177c",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/reset-generation.js",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/scoring.js",
+      "bytes": 20286,
+      "sha256": "b53d8adef86a425166d5e8e35031ba8af6cf31db965047fcae809e96992ae6da",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/scoring.js",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/vendor/pdfjs/pdf.mjs",
+      "bytes": 1047456,
+      "sha256": "91e29f812c593904e8d48d022db5ddf93e3443575d4765ac9bfbb42494cfbd8d",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/vendor/pdfjs/pdf.mjs",
+      "purpose": "Third-party PDF.js lazy renderer / worker",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": "Apache-2.0 original headers and full license retained"
+    },
+    {
+      "path": "vendor/accepted/r4m-advanced/vendor/pdfjs/pdf.worker.mjs",
+      "bytes": 2395538,
+      "sha256": "df3bf6bf6b8b8dac8a4042d8c4ecf1cf21e1d197e0fe231c192122409eba656b",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-advanced/vendor/pdfjs/pdf.worker.mjs",
+      "purpose": "Third-party PDF.js lazy renderer / worker",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": "Apache-2.0 original headers and full license retained"
+    },
+    {
+      "path": "vendor/accepted/r4m-responsive.css",
+      "bytes": 14789,
+      "sha256": "858e9bb4a16716ea222e74133ed6bceea123547eace41cf439e587fb4c58bcc9",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/r4m-responsive.css",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/shared.css",
+      "bytes": 126243,
+      "sha256": "8d4897c3a59d73061447965bd391f4e389275ad0d53e2b7165f9f0df73d707f5",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/shared.css",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/signature-pad.css",
+      "bytes": 995,
+      "sha256": "c54af27503c58cf365e8c07d004d4e74c611a93539b790eef85ae60fde1efb33",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/signature-pad.css",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/signature-pad.js",
+      "bytes": 4849,
+      "sha256": "d27633da48bc52e688c8e02b2e94e3656171ac796cf24fed7d780cd049acfe0a",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/signature-pad.js",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    },
+    {
+      "path": "vendor/accepted/submission-retry.js",
+      "bytes": 4488,
+      "sha256": "22ee2c32ee4fcb3f2eb6853781667ca65a3ecd9d1b6cbb9a3ff015211bebf860",
+      "source": "Desktop V1.0.1@e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9:web/submission-retry.js",
+      "purpose": "Static practice application",
+      "dataClass": "SYNTHETIC-OR-APPLICATION-SOURCE",
+      "publicationPermission": "OWNER APPROVED SYNTHETIC PUBLICATION (PRACTICE-05)",
+      "thirdPartyLicense": null
+    }
+  ]
+}
