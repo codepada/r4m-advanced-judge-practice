@@ -1,4 +1,4 @@
-import {practiceStorage,practiceRequest} from '/r4m-advanced-judge-practice/practice/bridge.js';
+import {practiceStorage,practiceRequest} from '/r4m-advanced-judge-practice/practice/bridge.js?practice=1.0.1';
 const localStorage=practiceStorage,sessionStorage=practiceStorage;
 const $ = (id) => document.getElementById(id);
 const LOGIN_PARAMS = new URLSearchParams(location.search);
@@ -9,15 +9,15 @@ const R4M_BASIC_LOGGED_OUT_KEY = 'r4mBasicLoggedOut';
 // The shared GM login remains the entry point. After authentication, Jr.Science
 // opens the PDF-aligned judge workflow; the Jr.Science brand is introduced only
 // after the authenticated hand-off, never on the main login screen.
-const JR_SCIENCE_JUDGE_PATH = '/r4m-advanced-judge-practice/vendor/accepted/jr-science/judge-v2/index-preview.html';
-const GM_BASIC_JUDGE_PATH = '/r4m-advanced-judge-practice/vendor/accepted/gm-basic/judge/index.html?appv=gm-basic-judge-v14';
+const JR_SCIENCE_JUDGE_PATH = '/r4m-advanced-judge-practice/vendor/accepted/jr-science/judge-v2/index-preview.html?practice=1.0.1';
+const GM_BASIC_JUDGE_PATH = '/r4m-advanced-judge-practice/vendor/accepted/gm-basic/judge/index.html?appv=gm-basic-judge-v14&practice=1.0.1';
 const GM_ADVANCED_PAGES = {
-  'continuity-stages': '/r4m-advanced-judge-practice/vendor/accepted/gm-advanced/judge/continuity-stages.html',
-  'science-energy': '/r4m-advanced-judge-practice/vendor/accepted/gm-advanced/judge/science-energy.html',
-  'creative-stage': '/r4m-advanced-judge-practice/vendor/accepted/gm-advanced/judge/creative-stage.html',
-  'overall-design': '/r4m-advanced-judge-practice/vendor/accepted/gm-advanced/judge/overall-design.html'
+  'continuity-stages': '/r4m-advanced-judge-practice/vendor/accepted/gm-advanced/judge/continuity-stages.html?practice=1.0.1',
+  'science-energy': '/r4m-advanced-judge-practice/vendor/accepted/gm-advanced/judge/science-energy.html?practice=1.0.1',
+  'creative-stage': '/r4m-advanced-judge-practice/vendor/accepted/gm-advanced/judge/creative-stage.html?practice=1.0.1',
+  'overall-design': '/r4m-advanced-judge-practice/vendor/accepted/gm-advanced/judge/overall-design.html?practice=1.0.1'
 };
-const GM_ADVANCED_INDEX_PATH = '/r4m-advanced-judge-practice/vendor/accepted/gm-advanced/judge/index.html';
+const GM_ADVANCED_INDEX_PATH = '/r4m-advanced-judge-practice/vendor/accepted/gm-advanced/judge/index.html?practice=1.0.1';
 let starting = true;
 let loginBusy = false;
 let logoutPending = FORCE_LOGOUT;
@@ -77,12 +77,12 @@ async function routeLoggedInUser(user) {
   } catch {}
   if (user.role === 'ADMIN') {
     setStatus('Login successful. Opening Admin...', 'success');
-    openApp('/r4m-advanced-judge-practice/vendor/accepted/admin/index.html');
+    openApp('/r4m-advanced-judge-practice/vendor/accepted/admin/index.html?practice=1.0.1');
     return;
   }
   if (user.role === 'HEAD_JUDGE') {
     setStatus('Login successful. Opening R4M Chief Judge...', 'success');
-    openApp('/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/chief-judge/index.html');
+    openApp('/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/chief-judge/index.html?practice=1.0.1');
     return;
   }
   if (user.role === 'PRINTER') {
@@ -97,7 +97,7 @@ async function routeLoggedInUser(user) {
     const r4mAdvancedOnly = assignedCompetitions.length > 0
       && assignedCompetitions.every((competition) => competition.moduleId === 'r4m-advanced');
     setStatus(r4mAdvancedOnly ? 'Opening R4M Printer...' : 'Opening Printer...', 'success');
-    openApp(r4mAdvancedOnly ? '/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/printer/index.html' : '/r4m-advanced-judge-practice/vendor/accepted/jr-programmer/printer/index.html');
+    openApp(r4mAdvancedOnly ? '/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/printer/index.html?practice=1.0.1' : '/r4m-advanced-judge-practice/vendor/accepted/jr-programmer/printer/index.html?practice=1.0.1');
     return;
   }
 
@@ -141,23 +141,23 @@ async function routeLoggedInUser(user) {
   const jrAssignment = assignedCompetitions.find((competition) => competition.moduleId === 'jr-programmer');
   if (jrAssignment && assignedCompetitions.every((competition) => competition.moduleId === 'jr-programmer')) {
     setStatus('Opening Jr Programmer...', 'success');
-    openApp('/r4m-advanced-judge-practice/vendor/accepted/jr-programmer/judge/index.html');
+    openApp('/r4m-advanced-judge-practice/vendor/accepted/jr-programmer/judge/index.html?practice=1.0.1');
     return;
   }
   const r4mAdvancedAssignment = assignedCompetitions.find((competition) => competition.moduleId === 'r4m-advanced');
   if (r4mAdvancedAssignment && assignedCompetitions.every((competition) => competition.moduleId === 'r4m-advanced')) {
     setStatus('Opening R4M Advanced...', 'success');
-    openApp('/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/judge/index.html');
+    openApp('/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/judge/index.html?practice=1.0.1');
     return;
   }
   const r4mBasicAssignment = assignedCompetitions.find((competition) => competition.moduleId === 'r4m-basic');
   if (r4mBasicAssignment && assignedCompetitions.every((competition) => competition.moduleId === 'r4m-basic')) {
     setStatus('Opening R4M Basic...', 'success');
-    openApp('/r4m-advanced-judge-practice/vendor/accepted/r4m-basic/judge/index.html');
+    openApp('/r4m-advanced-judge-practice/vendor/accepted/r4m-basic/judge/index.html?practice=1.0.1');
     return;
   }
   setStatus('Opening Judge page...', 'success');
-  openApp('/r4m-advanced-judge-practice/vendor/accepted/judge/index.html');
+  openApp('/r4m-advanced-judge-practice/vendor/accepted/judge/index.html?practice=1.0.1');
 }
 
 async function login() {
@@ -219,7 +219,7 @@ async function finishLogout() {
     localStorage.removeItem(R4M_LOGGED_OUT_KEY);
     localStorage.removeItem(R4M_BASIC_LOGGED_OUT_KEY);
   } catch {}
-  history.replaceState(null, '', '/r4m-advanced-judge-practice/vendor/accepted/index.html');
+  history.replaceState(null, '', '/r4m-advanced-judge-practice/vendor/accepted/index.html?practice=1.0.1');
 }
 
 async function startLoginPage() {

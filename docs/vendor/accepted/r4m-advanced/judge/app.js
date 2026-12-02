@@ -1,21 +1,22 @@
-import {practiceStorage,practiceRequest} from '/r4m-advanced-judge-practice/practice/bridge.js';
+import {practiceStorage,practiceRequest} from '/r4m-advanced-judge-practice/practice/bridge.js?practice=1.0.1';
 const localStorage=practiceStorage,sessionStorage=practiceStorage;
-import {presentRegistration,registrationRow,schoolName,registrationIdentity,presentRegistrationHeader} from '../registration.js';
-import { R4MResetClient } from '../reset-generation.js';
+import {activeMaximumScoreContext,resumedMaximumScoreContext,summaryMaximumScoreText} from '../../../../practice/maximum-score.js?practice=1.0.1';
+import {presentRegistration,registrationRow,schoolName,registrationIdentity,presentRegistrationHeader} from '../registration.js?practice=1.0.1';
+import { R4MResetClient } from '../reset-generation.js?practice=1.0.1';
 const resetClient = new R4MResetClient();
-import { readTeamRunLottery } from '../lottery-authority.js';
-import { CALCULATORS, MAX_TOTAL_SCORE, MISSION_MAX, MODULE_ID, RULE_VERSION, calculateScore, transitionM4VehicleCount } from '../scoring.js?v=r4m-advanced-no-confirm-v2';
-import { R4MDraftLifecycle, r4mDraftContent } from './draft-lifecycle.js';
-import { pendingM2Reviews, m2ReviewNames } from './review-guidance.js';
-import { validateOfficialEditBaseline, inspectOfficialCorrectionDrafts, officialBaselineAssessment, officialCorrectionError, officialCorrectionReview, officialCorrectionChanged } from './official-edit.js';
+import { readTeamRunLottery } from '../lottery-authority.js?practice=1.0.1';
+import { CALCULATORS, MAX_TOTAL_SCORE, MISSION_MAX, MODULE_ID, RULE_VERSION, calculateScore, transitionM4VehicleCount } from '../scoring.js?v=r4m-advanced-no-confirm-v2&practice=1.0.1';
+import { R4MDraftLifecycle, r4mDraftContent } from './draft-lifecycle.js?practice=1.0.1';
+import { pendingM2Reviews, m2ReviewNames } from './review-guidance.js?practice=1.0.1';
+import { validateOfficialEditBaseline, inspectOfficialCorrectionDrafts, officialBaselineAssessment, officialCorrectionError, officialCorrectionReview, officialCorrectionChanged } from './official-edit.js?practice=1.0.1';
 import { CarLotteryLocalDraft, carLotteryDraftIdentity, normalizeCarLotteryAssessment,
-  initialCarLotteryAssessment, changeCarLotteryAssessment, colorPassLimit, confirmCarLotteryCount } from './car-lottery-draft.js';
-import { beginSubmissionEdit, prepareSubmission, confirmSubmission, retireRejectedSubmission } from '../../submission-retry.js';
+  initialCarLotteryAssessment, changeCarLotteryAssessment, colorPassLimit, confirmCarLotteryCount } from './car-lottery-draft.js?practice=1.0.1';
+import { beginSubmissionEdit, prepareSubmission, confirmSubmission, retireRejectedSubmission } from '../../submission-retry.js?practice=1.0.1';
 import { assertR4MSamePendingSubmission, beginR4MSubmissionRecovery, getR4MRecoveryOperation,
   recordR4MRecoveryOperation, getR4MRecoveryResponse, recordR4MRecoveryResponse,
   validateR4MCommitReadback, r4mSha256Hex, resolveRejectedR4MSubmission, pendingR4MSubmission, recoverPendingR4MSubmission, r4mRecoveryEqual,
-  clearR4MSubmissionRecovery } from './submission-recovery.js';
-import { assignmentConfirmationKey, showJudgeAssignmentConfirmation } from '../../judge/assignment-confirmation.js?v=judge-assignment-v1';
+  clearR4MSubmissionRecovery } from './submission-recovery.js?practice=1.0.1';
+import { assignmentConfirmationKey, showJudgeAssignmentConfirmation } from '../../judge/assignment-confirmation.js?v=judge-assignment-v1&practice=1.0.1';
 
 const $ = (id) => document.getElementById(id);
 const dashboardSummaryView = $('dashboardSummaryView');
@@ -209,6 +210,7 @@ const state = {
   correctionBaseSubmissionId: null,
   officialEditBaseline: null,
   officialScoreReference: null,
+  summaryMaximumContext: null,
   correctionEdited: false,
   inspectionTeam: null,
   inspectionPayload: null,
@@ -1922,8 +1924,13 @@ function renderViolation50View() {
     <small>Provisional draft control. It uses the existing field and current calculation only.</small>`;
 }
 
+function summaryScoreText(score) {
+  return summaryMaximumScoreText(score,{competition:state.competition,teamId:state.team?.id,
+    context:state.summaryMaximumContext,historical:state.scoreViewOnly||state.isResubmission});
+}
+
 function renderDashboardSummaryView() {
-  $('summaryScoreTotal').textContent = `${currentResult().totalScore} / ${MAX_TOTAL_SCORE} pts`;
+  $('summaryScoreTotal').textContent = summaryScoreText(currentResult().totalScore);
 }
 
 function setOverlayOpen(drawerId, tabId, bodyClass, open, label) {
@@ -2548,7 +2555,7 @@ function renderSummary() {
   const signature = state.rawInput.studentSignature;
   $('summaryDrawer').classList.toggle('view-mode', state.scoreViewOnly);
   updateSignatureTitles();
-  $('summaryScoreTotal').textContent = `${result.totalScore} / ${MAX_TOTAL_SCORE} pts`;
+  $('summaryScoreTotal').textContent = summaryScoreText(result.totalScore);
   updateSignaturePrompt();
   $('summaryScoreBody').innerHTML = scoreConfirmRows(result, { includeTime: state.scoreViewOnly });
   $('summarySubmitPanel').hidden = state.scoreViewOnly || !state.team || $('scoringPage').hidden;
@@ -2675,6 +2682,7 @@ function persistLocalScoringDraft({ serverSyncStatus = 'pending', serverRevision
     teamId: state.team.id,
     judgeUserId: state.user.id,
     judgeId: state.user.judgeId || null,
+    summaryMaximumContext: state.summaryMaximumContext ? structuredClone(state.summaryMaximumContext) : null,
     payload: { rawInput: structuredClone(state.rawInput), ...(state.officialEditBaseline && state.carLotteryRecord?.selectiveReview
       ? { correctionReview: officialCorrectionReview(state.officialEditRaw, state.carLotteryDraft.identity, state.carLotteryRecord) } : {}) },
     correctionReason: state.correctionReason.trim(),
@@ -3530,6 +3538,10 @@ async function loadScorePayload(team, { includeDraft = true, selectionGeneration
   const correctionMatches = record => Boolean(submittedScore?.submissionId && record?.correctionBaseSubmissionId === submittedScore.submissionId);
   const mayRestore = !submittedScore?.payload || correctionMatches(local.record);
   const selection = mayRestore ? lifecycle.restore(local.record) : 'server';
+  const maximumActorScope={userId:state.user.id,sessionId:state.session.id,resetGeneration:resetClient.identity?.generation};
+  state.summaryMaximumContext=local.error||lifecycle.conflict?null
+    :!serverDraft&&!local.record?activeMaximumScoreContext(state.competition,team.id,maximumActorScope)
+    :resumedMaximumScoreContext(state.competition,team.id,local.record,selection,maximumActorScope);
   // ZERO_SCORE has no scored-input/evidence snapshot. Build only an in-memory
   // editing baseline from the existing model; keep the server receipt intact.
   state.rawInput = zeroScore
@@ -3811,6 +3823,7 @@ async function openTeam(team, correction = {}) {
   state.correctionBaseSubmissionId = null;
   state.officialEditBaseline = null;
   state.officialScoreReference = null;
+  state.summaryMaximumContext = null;
   state.officialEditRaw = null;
   state.resumedCarLotteryReview = null;
   state.correctionEdited = false;

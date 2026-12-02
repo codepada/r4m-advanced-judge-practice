@@ -2,7 +2,12 @@ import {readFile,writeFile,mkdir,rm} from 'node:fs/promises';
 import {resolve,relative,dirname,extname} from 'node:path';
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
+import {adaptDynamicMaximum} from './dynamic-maximum-adapter.mjs';
+import {maximumScoreAuthority} from '../practice/maximum-metadata.js';
 const root=resolve(import.meta.dirname,'..');
+const {version}=JSON.parse(await readFile(resolve(root,'package.json'),'utf8'));
+const releaseQuery='practice='+version;
+const versioned=p=>p+(p.includes('?')?'&':'?')+releaseQuery;
 const base=process.env.PRACTICE_BASE||'/r4m-advanced-judge-practice/';
 assert(/^\/[a-zA-Z0-9/_-]*\/$/.test(base)||base==='/');
 const publicBuild=process.argv.includes('--public');
@@ -22,6 +27,7 @@ function between(s,start,end,replacement){const a=s.indexOf(start),b=s.indexOf(e
 function adapt(path,text){
  const original=text;
  if(path==='vendor/accepted/r4m-advanced/judge/app.js'){
+  text=adaptDynamicMaximum(text,base);
   text=between(text,'async function rawApi(', '// Only bootstrap reads', 'async function rawApi(path,options={}) { return practiceRequest(path,options); }\n\n');
   text=between(text,'function expireSessionCookie()', '\nfunction ', 'function expireSessionCookie() {}\n');
   text=text.replaceAll('Saved on this device','Saved in this practice tab').replaceAll('server sync','practice sync').replaceAll('Official Score:','Previous Practice Score:').replaceAll('Submitted successfully','Practice submitted — not official').replaceAll('Submitted already accepted','Practice submission already accepted — not official');
@@ -35,14 +41,20 @@ function adapt(path,text){
  // The injected bridge is already base-aware and is not an accepted-web asset.
  text=text.replaceAll(base+'vendor/accepted/'+base.slice(1)+'practice/bridge.js',base+'practice/bridge.js');
  if(path==='vendor/accepted/index.html')text=text.replace('<h1>JUDGE ID</h1>','<h1>JUDGE ID</h1><p class="muted">Practice only. Use the practice password; never your competition password.</p>');
+ if(extname(path)==='.js')text=text.replace(/(from\s*|import\(\s*)(["'])([^"']+\.m?js(?:\?[^"']*)?)\2/g,(all,start,q,url)=>start+q+versioned(url)+q);
+ if(extname(path)==='.html')text=text.replace(/(<script\b[^>]*\bsrc=)(["'])([^"']+\.m?js(?:\?[^"']*)?)\2/g,(all,start,q,url)=>start+q+versioned(url)+q);
+ if(path==='practice/host.js')text=text.replace("'vendor/accepted/index.html'",JSON.stringify(versioned('vendor/accepted/index.html')));
+ if(path==='vendor/accepted/login.js')text=text.replace(/(["'])(\/[^"'\s]*\.html(?:\?[^"'\s]*)?)\1/g,(all,q,url)=>q+versioned(url)+q);
  if(text!==original)changes.push({path,purpose:'Practice transport/storage or base-path adaptation',originalSha256:sha(original),generatedSha256:sha(text)});
  return text;
 }
-const ownFiles=['practice/host.js','practice/host.css','practice/runtime.js','practice/hash.js','practice/bridge.js','practice/settings.js','practice/synthetic-config.json','THIRD-PARTY-NOTICES.txt','licenses/PDFJS-LICENSE.txt'];
+assert.equal(sha(await readFile(resolve(root,'practice/maximum-score.js'))),maximumScoreAuthority.source.displayHelperSha256,'Desktop display helper drift');
+const ownFiles=['practice/maximum-score.js','practice/maximum-metadata.js','practice/maximum-projection.js','practice/host.js','practice/host.css','practice/runtime.js','practice/hash.js','practice/bridge.js','practice/settings.js','practice/synthetic-config.json','THIRD-PARTY-NOTICES.txt','licenses/PDFJS-LICENSE.txt'];
 // Explicit paths only: unexpected files, private loaders and tests cannot leak into a build.
 for(const p of [...inventory.map(f=>f.path),...ownFiles]){await mkdir(dirname(resolve(output,p)),{recursive:true});let data=await readFile(resolve(root,p));if(['.js','.css','.html'].includes(extname(p)))data=Buffer.from(adapt(p,data.toString()));await writeFile(resolve(output,p),data);}
-await writeFile(resolve(output,'index.html'),await readFile(resolve(root,'index.html')));
-await writeFile(resolve(output,'practice/build-contract.json'),JSON.stringify({mode:publicBuild?'PUBLIC-PRACTICE':'LOCAL-ONLY-PRACTICE',base,realSnapshotIncluded:false,publicationApproved:publicBuild})+'\n');
+const entry=(await readFile(resolve(root,'index.html'),'utf8')).replace('./practice/host.js',versioned('./practice/host.js'));
+await writeFile(resolve(output,'index.html'),entry);
+await writeFile(resolve(output,'practice/build-contract.json'),JSON.stringify({version,maximumAuthorityCommit:maximumScoreAuthority.source.commit,mode:publicBuild?'PUBLIC-PRACTICE':'LOCAL-ONLY-PRACTICE',base,realSnapshotIncluded:false,publicationApproved:publicBuild})+'\n');
 // A non-application marker makes accidental use as an approved deployment explicit.
 if(publicBuild)await writeFile(resolve(output,'.nojekyll'),'');
 else await writeFile(resolve(output,'LOCAL-ONLY-NOT-APPROVED-FOR-PUBLICATION.txt'),'Synthetic configuration only. Local preview artifact; use the reviewed docs build for publication.\n');

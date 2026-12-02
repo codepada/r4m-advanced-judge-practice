@@ -1,4 +1,4 @@
-import { validLotteryOrder } from '../lottery-authority.js';
+import { validLotteryOrder } from '../lottery-authority.js?practice=1.0.1';
 
 export const M2_COLOR_FIELDS = Object.freeze({ RED: 'red2FCount', GREEN: 'green3FCount', BLUE: 'blue4FCount' });
 export const M2_SHARED_FIELDS = Object.freeze(['dAreaCount', 'parkNonCaCount']);

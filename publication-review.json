@@ -1,5 +1,5 @@
 {
-  "phase": "PRACTICE-05",
+  "phase": "PRACTICE-V1.0.1-DYNAMIC-MAX",
   "ownerAcceptance": "PASS",
   "publicationAuthorized": true,
   "repository": "codepada/r4m-advanced-judge-practice",
@@ -10,12 +10,24 @@
   "thirdPartyNotices": "Apache-2.0 copy and original PDF.js headers retained",
   "privacyGatePassed": true,
   "hold": "RELEASED",
-  "gates": {
+  "release": "practice-v1.0.1",
+  "desktopReleaseAcceptance": "PASS",
+  "practiceV101PhysicalAcceptance": "PENDING",
+  "maximumAuthorityCommit": "452b800c3554d8c1a10db3ad4a6d4541710e3feb",
+  "previousReleaseGates": {
     "assetReview": "60 images and 26 manual pages: PASS",
     "sourcePrivacy": "No private roster names or production IDs matched",
     "rosterStructure": "86 synthetic names; approved table/order/category/assignment structure preserved",
     "unit": "34/34 PASS",
     "localBrowser": "25/25 PASS after table fixture expectation update",
     "license": "Full PDF.js Apache-2.0 license included"
+  },
+  "gates": {
+    "authorityUnit": "4/4 PASS",
+    "memoryRuntimeRegression": "14/14 PASS",
+    "localBrowser": "18/18 PASS (5 dynamic + 12 relevant existing + 1 refresh/tab isolation)",
+    "acceptedVendorHashes": "85/85 unchanged",
+    "roster": "86 synthetic teams, 8 judges, Areas A-H; source fixture unchanged",
+    "publicationScope": "Existing approved logos/images/manuals/licenses plus generated Desktop display metadata; no real roster"
   }
 }

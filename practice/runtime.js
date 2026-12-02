@@ -3,6 +3,7 @@ import {colorPassLimit, M2_COLOR_FIELDS, validSelectiveReview, carLotteryDraftId
 import {officialCorrectionChanged,officialEditContent} from '../vendor/accepted/r4m-advanced/judge/official-edit.js';
 import {r4mRecoveryEqual as equal, r4mRecoveryCanonical as canonical, r4mSha256Hex as digest} from './hash.js';
 import {practicePassword} from './settings.js';
+import {practiceCompetitionProjection} from './maximum-projection.js';
 
 const copy = value => value == null ? value : structuredClone(value);
 const now = () => new Date().toISOString();
@@ -109,7 +110,7 @@ export class PracticeRuntime {
     this.requireSession();
     if(p==='/api/session/restore'&&method==='GET')return{user:this.user,session:this.session};
     if(p==='/api/assignments'&&method==='GET')return[this.assignment()];
-    if(p==='/api/competitions'&&method==='GET')return[c];
+    if(p==='/api/competitions'&&method==='GET')return[practiceCompetitionProjection(c)];
     if(p==='/api/categories'&&method==='GET')return this.config.categories;
     if(p.endsWith('/r4m-advanced/reset-generation')&&method==='GET'){
       if(p!==`/api/competitions/${c.id}/r4m-advanced/reset-generation`)fail('FORBIDDEN',403);
@@ -122,7 +123,7 @@ export class PracticeRuntime {
     }
     if(p==='/api/judge/roster'&&method==='GET'){
       if(q.get('assignmentId')!==this.assignment().id)fail('FORBIDDEN',403);
-      return{assignment:this.assignment(),competition:c,teams:this.config.teams.filter(t=>this.assignment().teamIds.includes(t.id)).map(t=>({...t,status:this.results.has(t.id)?'SUBMITTED':'NOT_STARTED'})),rows:this.rows(),inspections:[],drafts:[],inspectionRequirement:'NOT_REQUIRED'};
+      return{assignment:this.assignment(),competition:practiceCompetitionProjection(c),teams:this.config.teams.filter(t=>this.assignment().teamIds.includes(t.id)).map(t=>({...t,status:this.results.has(t.id)?'SUBMITTED':'NOT_STARTED'})),rows:this.rows(),inspections:[],drafts:[],inspectionRequirement:'NOT_REQUIRED'};
     }
     if(p==='/api/teams'&&method==='GET'){if(q.get('competitionId')!==c.id)fail('FORBIDDEN',403);return this.config.teams.filter(t=>this.assignment().teamIds.includes(t.id));}
     if(p==='/api/modules/r4m-advanced/results'&&method==='GET'){if(q.get('competitionId')!==c.id)fail('FORBIDDEN',403);return{rows:this.rows()};}

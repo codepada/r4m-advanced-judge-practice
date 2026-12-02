@@ -1,4 +1,4 @@
-import { colorPassLimit, M2_COLOR_FIELDS } from './car-lottery-draft.js';
+import { colorPassLimit, M2_COLOR_FIELDS } from './car-lottery-draft.js?practice=1.0.1';
 
 const LABELS = Object.freeze({ RED: 'RED (2F)', GREEN: 'GREEN (3F)', BLUE: 'BLUE (4F)' });
 const categories = [
