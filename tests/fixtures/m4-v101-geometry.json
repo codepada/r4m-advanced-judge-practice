@@ -1,0 +1,846 @@
+{
+  "768x1024": [
+    {
+      "key": "m4-dashboard-card m4-electric-card",
+      "rect": [
+        37.234375,
+        102.390625,
+        693.53125,
+        327.328125
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "8px",
+      "src": null
+    },
+    {
+      "key": "m4-area-image",
+      "rect": [
+        46.234375,
+        134.640625,
+        289.53125,
+        286.078125
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-EV-Area.png"
+    },
+    {
+      "key": "m4-electric-car-image",
+      "rect": [
+        342.25,
+        134.640625,
+        180,
+        286.078125
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-EVcar.png"
+    },
+    {
+      "key": "vehicleCount",
+      "rect": [
+        528.734375,
+        253.671875,
+        57.328125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicleCount",
+      "rect": [
+        590.0625,
+        253.671875,
+        57.328125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicleCount",
+      "rect": [
+        651.390625,
+        253.671875,
+        57.328125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "m4-dashboard-card m4-vehicle-card m4-vehicle-1 is-disabled",
+      "rect": [
+        37.234375,
+        437.71875,
+        342.765625,
+        454.640625
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "8px",
+      "src": null
+    },
+    {
+      "key": "m4-vehicle-image",
+      "rect": [
+        118.609375,
+        469.96875,
+        180,
+        203.390625
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-EVcar.png"
+    },
+    {
+      "key": "m4-passenger-icon",
+      "rect": [
+        46.234375,
+        710.359375,
+        30,
+        38
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-P1.png"
+    },
+    {
+      "key": "vehicle1BlackPassengers",
+      "rect": [
+        126.234375,
+        679.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1BlackPassengers",
+      "rect": [
+        188.421875,
+        679.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1BlackPassengers",
+      "rect": [
+        250.609375,
+        679.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1BlackPassengers",
+      "rect": [
+        312.796875,
+        679.359375,
+        58.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1BlackPassengers",
+      "rect": [
+        126.234375,
+        731.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "m4-passenger-icon",
+      "rect": [
+        46.234375,
+        814.359375,
+        30,
+        38
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-P2.png"
+    },
+    {
+      "key": "vehicle1WhitePassengers",
+      "rect": [
+        126.234375,
+        783.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1WhitePassengers",
+      "rect": [
+        188.421875,
+        783.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1WhitePassengers",
+      "rect": [
+        250.609375,
+        783.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1WhitePassengers",
+      "rect": [
+        312.796875,
+        783.359375,
+        58.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1WhitePassengers",
+      "rect": [
+        126.234375,
+        835.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "m4-dashboard-card m4-vehicle-card m4-vehicle-2 is-disabled",
+      "rect": [
+        388,
+        437.71875,
+        342.765625,
+        454.640625
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "8px",
+      "src": null
+    },
+    {
+      "key": "m4-vehicle-image",
+      "rect": [
+        469.375,
+        469.96875,
+        180,
+        203.390625
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-EVcar.png"
+    },
+    {
+      "key": "m4-passenger-icon",
+      "rect": [
+        397,
+        710.359375,
+        30,
+        38
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-P1.png"
+    },
+    {
+      "key": "vehicle2BlackPassengers",
+      "rect": [
+        477,
+        679.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2BlackPassengers",
+      "rect": [
+        539.1875,
+        679.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2BlackPassengers",
+      "rect": [
+        601.375,
+        679.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2BlackPassengers",
+      "rect": [
+        663.5625,
+        679.359375,
+        58.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2BlackPassengers",
+      "rect": [
+        477,
+        731.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "m4-passenger-icon",
+      "rect": [
+        397,
+        814.359375,
+        30,
+        38
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-P2.png"
+    },
+    {
+      "key": "vehicle2WhitePassengers",
+      "rect": [
+        477,
+        783.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2WhitePassengers",
+      "rect": [
+        539.1875,
+        783.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2WhitePassengers",
+      "rect": [
+        601.375,
+        783.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2WhitePassengers",
+      "rect": [
+        663.5625,
+        783.359375,
+        58.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2WhitePassengers",
+      "rect": [
+        477,
+        835.359375,
+        58.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "secondary",
+      "rect": [
+        174,
+        914.609375,
+        420,
+        48
+      ],
+      "font": "750 14px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "6px 18px",
+      "src": null
+    }
+  ],
+  "1024x768": [
+    {
+      "key": "m4-dashboard-card m4-electric-card",
+      "rect": [
+        48,
+        92.671875,
+        928,
+        229.375
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "8px",
+      "src": null
+    },
+    {
+      "key": "m4-area-image",
+      "rect": [
+        57,
+        124.921875,
+        391.84375,
+        188.125
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-EV-Area.png"
+    },
+    {
+      "key": "m4-electric-car-image",
+      "rect": [
+        487.296875,
+        124.921875,
+        180,
+        188.125
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-EVcar.png"
+    },
+    {
+      "key": "vehicleCount",
+      "rect": [
+        705.75,
+        194.984375,
+        57.328125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicleCount",
+      "rect": [
+        767.078125,
+        194.984375,
+        57.328125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicleCount",
+      "rect": [
+        828.40625,
+        194.984375,
+        57.328125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "m4-dashboard-card m4-vehicle-card m4-vehicle-1 is-disabled",
+      "rect": [
+        48,
+        330.046875,
+        460,
+        318.609375
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "8px",
+      "src": null
+    },
+    {
+      "key": "m4-vehicle-image",
+      "rect": [
+        188,
+        362.296875,
+        180,
+        171.359375
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-EVcar.png"
+    },
+    {
+      "key": "m4-passenger-icon",
+      "rect": [
+        57,
+        544.65625,
+        30,
+        38
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-P1.png"
+    },
+    {
+      "key": "vehicle1BlackPassengers",
+      "rect": [
+        137,
+        539.65625,
+        69.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1BlackPassengers",
+      "rect": [
+        210.1875,
+        539.65625,
+        69.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1BlackPassengers",
+      "rect": [
+        283.390625,
+        539.65625,
+        69.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1BlackPassengers",
+      "rect": [
+        356.59375,
+        539.65625,
+        69.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1BlackPassengers",
+      "rect": [
+        429.796875,
+        539.65625,
+        69.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "m4-passenger-icon",
+      "rect": [
+        57,
+        596.65625,
+        30,
+        38
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-P2.png"
+    },
+    {
+      "key": "vehicle1WhitePassengers",
+      "rect": [
+        137,
+        591.65625,
+        69.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1WhitePassengers",
+      "rect": [
+        210.1875,
+        591.65625,
+        69.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1WhitePassengers",
+      "rect": [
+        283.390625,
+        591.65625,
+        69.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1WhitePassengers",
+      "rect": [
+        356.59375,
+        591.65625,
+        69.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle1WhitePassengers",
+      "rect": [
+        429.796875,
+        591.65625,
+        69.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "m4-dashboard-card m4-vehicle-card m4-vehicle-2 is-disabled",
+      "rect": [
+        516,
+        330.046875,
+        460,
+        318.609375
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "8px",
+      "src": null
+    },
+    {
+      "key": "m4-vehicle-image",
+      "rect": [
+        656,
+        362.296875,
+        180,
+        171.359375
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-EVcar.png"
+    },
+    {
+      "key": "m4-passenger-icon",
+      "rect": [
+        525,
+        544.65625,
+        30,
+        38
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-P1.png"
+    },
+    {
+      "key": "vehicle2BlackPassengers",
+      "rect": [
+        605,
+        539.65625,
+        69.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2BlackPassengers",
+      "rect": [
+        678.1875,
+        539.65625,
+        69.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2BlackPassengers",
+      "rect": [
+        751.390625,
+        539.65625,
+        69.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2BlackPassengers",
+      "rect": [
+        824.59375,
+        539.65625,
+        69.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2BlackPassengers",
+      "rect": [
+        897.796875,
+        539.65625,
+        69.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "m4-passenger-icon",
+      "rect": [
+        525,
+        596.65625,
+        30,
+        38
+      ],
+      "font": "16px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "0px",
+      "src": "/r4m-advanced-judge-practice/vendor/accepted/r4m-advanced/assets/mission/M4-P2.png"
+    },
+    {
+      "key": "vehicle2WhitePassengers",
+      "rect": [
+        605,
+        591.65625,
+        69.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2WhitePassengers",
+      "rect": [
+        678.1875,
+        591.65625,
+        69.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2WhitePassengers",
+      "rect": [
+        751.390625,
+        591.65625,
+        69.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2WhitePassengers",
+      "rect": [
+        824.59375,
+        591.65625,
+        69.203125,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "vehicle2WhitePassengers",
+      "rect": [
+        897.796875,
+        591.65625,
+        69.1875,
+        48
+      ],
+      "font": "750 17px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "3px",
+      "src": null
+    },
+    {
+      "key": "secondary",
+      "rect": [
+        302,
+        668.328125,
+        420,
+        48
+      ],
+      "font": "750 15.36px system-ui, -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Thai\", Tahoma, sans-serif",
+      "padding": "6px 18px",
+      "src": null
+    }
+  ]
+}

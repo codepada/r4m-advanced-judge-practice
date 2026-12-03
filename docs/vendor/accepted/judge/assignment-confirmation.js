@@ -1,4 +1,4 @@
-import {practiceStorage,practiceRequest} from '/r4m-advanced-judge-practice/practice/bridge.js?practice=1.0.1';
+import {practiceStorage,practiceRequest} from '/r4m-advanced-judge-practice/practice/bridge.js?practice=1.0.2';
 const localStorage=practiceStorage,sessionStorage=practiceStorage;
 const styleId = 'judge-assignment-confirmation-style';
 

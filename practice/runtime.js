@@ -1,6 +1,7 @@
-import {calculateScore, RULE_VERSION} from '../vendor/accepted/r4m-advanced/scoring.js';
+import {calculateScore, RULE_VERSION,assertCurrentM4ScoringModel,M4_SCORING_MODEL_REVISION} from './m4-authority/scoring.js';
 import {colorPassLimit, M2_COLOR_FIELDS, validSelectiveReview, carLotteryDraftIdentity} from '../vendor/accepted/r4m-advanced/judge/car-lottery-draft.js';
-import {officialCorrectionChanged,officialEditContent} from '../vendor/accepted/r4m-advanced/judge/official-edit.js';
+import {officialCorrectionChanged} from './m4-authority/correction.js';
+import {officialEditContent} from '../vendor/accepted/r4m-advanced/judge/official-edit.js';
 import {r4mRecoveryEqual as equal, r4mRecoveryCanonical as canonical, r4mSha256Hex as digest} from './hash.js';
 import {practicePassword} from './settings.js';
 import {practiceCompetitionProjection} from './maximum-projection.js';
@@ -151,6 +152,8 @@ export class PracticeRuntime {
     if(p==='/api/drafts'&&method==='POST'){
       const t=this.scopedBody(b);this.requireLock(t);const key=`${this.user.id}:${t.id}`,old=this.drafts.get(key);
       if(!Number.isSafeInteger(b.revision)||b.revision!==(old?.revision||0)+1){if(old?.revision===b.revision&&equal(old.payload,b.payload))return old;fail('DRAFT_REVISION_CONFLICT');}
+      const incoming=b.payload?.rawInput?.missions?.M4,previous=old?.payload?.rawInput?.missions?.M4;
+      if(previous?.m4ScoringModelRevision===M4_SCORING_MODEL_REVISION&&incoming?.m4ScoringModelRevision!==M4_SCORING_MODEL_REVISION)fail('INVALID_M4_SCORING_MODEL_DOWNGRADE',400);
       calculateScore(b.payload?.rawInput);const draft={...copy(b),id:old?.id||this.id('draft'),userId:this.user.id,sessionId:this.session.id,createdAt:old?.createdAt||now(),updatedAt:now()};this.drafts.set(key,draft);return draft;
     }
     if(p==='/api/submissions'&&method==='GET'){const t=this.active(q.get('teamId'));if(q.get('moduleId')!=='r4m-advanced')fail('PRACTICE_SCOPE_INVALID',403);return this.official(t);}
@@ -165,6 +168,7 @@ export class PracticeRuntime {
     const epoch=this.generation,t=this.scope(b.scope);this.requireLock(t);const r=this.run(t);
     return this.memo('PREPARE',b.operationKey,b,async()=>{
       if(this.cancelled.has(`${this.user.id}:${b.operationKey}`))fail('R4M_PREPARE_CANCELLED');
+      try{assertCurrentM4ScoringModel(b.payload?.rawInput);}catch(e){fail(e.message,400);}
       const raw=b.payload?.rawInput,checks=b.carLotteryChecks==null?Array(9).fill('FAIL'):b.carLotteryChecks,calculated=this.validateInput(raw,checks);
       const draft=this.drafts.get(`${this.user.id}:${t.id}`);if(!draft||!equal(draft.payload.rawInput,raw))fail('DRAFT_REVISION_CONFLICT');
       const old=this.results.get(t.id),review=draft.payload.correctionReview?.assessment;

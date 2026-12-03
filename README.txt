@@ -1,6 +1,6 @@
 R4M Advanced Judge Practice — PUBLIC SYNTHETIC PRACTICE v1.0.0
 
-Independent project; production Desktop V1.0.1 remains frozen.
+Independent practice project; builds do not modify the accepted Desktop application.
 Source baseline: e4c05b4bef9a9b36513233c9c4f7cfcdcc957dd9.
 
 This static practice uses the accepted Judge UI and exact scoring.js calculators.
@@ -101,3 +101,11 @@ Summary fit, simulated submission, retries, logout, reset, memory isolation,
 private mapping and project-subpath PDF worker loading. They do not constitute
 physical iPad Safari or Android acceptance. Those devices remain unverified;
 no WebKit test runtime was installed. Physical device compatibility remains a separate check. Do not start a preview listener to bypass this.
+
+PRACTICE V1.0.2 — M4 correction
+Desktop authority: 1ec49a246b6eea05ac3ea51acca650b403a02a1f (Owner physical iPad acceptance PASS).
+Original vendor/accepted inventory remains immutable. Build adapts only generated copies.
+M4 scorer is copied byte-for-byte from the committed Desktop release. Vehicle points are independent of both passenger groups; changing qualifying vehicle count preserves passenger values.
+Overload uses entered Black/White counts only. Additional passengers outside those counts cannot be independently represented. No fields or layout were added.
+M4 max300, full3700 and configuration-derived current2380 are preserved.
+Practice remains synthetic, memory-only and NOT OFFICIAL. Physical Practice V1.0.2 iPad acceptance is pending.

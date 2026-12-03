@@ -1,5 +1,5 @@
-import {maximumScoreAuthority as authority} from './maximum-metadata.js?practice=1.0.1';
-import {proposedMaximumScore} from './maximum-score.js?practice=1.0.1';
+import {maximumScoreAuthority as authority} from './maximum-metadata.js?practice=1.0.2';
+import {proposedMaximumScore} from './maximum-score.js?practice=1.0.2';
 
 // Display read projection only. The accepted calculator and submission payload stay unchanged.
 export function practiceCompetitionProjection(competition) {

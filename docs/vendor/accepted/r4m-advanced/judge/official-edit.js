@@ -1,6 +1,6 @@
-import { calculateScore } from '../scoring.js?v=r4m-advanced-no-confirm-v2&practice=1.0.1';
-import { reviewAssessment, validSelectiveReview } from './car-lottery-draft.js?practice=1.0.1';
-import { r4mDraftContent } from './draft-lifecycle.js?practice=1.0.1';
+import { calculateScore } from '../scoring.js?v=r4m-advanced-no-confirm-v2&practice=1.0.2';
+import { reviewAssessment, validSelectiveReview } from './car-lottery-draft.js?practice=1.0.2';
+import { r4mDraftContent } from './draft-lifecycle.js?practice=1.0.2';
 
 export function officialCorrectionError(kind, differences = []) {
   const error = new Error(`Saved correction needs review (${kind}${differences.length ? `: ${differences.slice(0, 12).join(', ')}` : ''}). The draft and Official result are preserved. Ask Admin to review before editing; no automatic repair was made.`);

@@ -9,7 +9,7 @@ const cases=[['current',null,2380,{width:768,height:1024}],['current',null,2380,
 for(const [label,missions,maximum,viewport]of cases)test(`Practice dynamic maximum ${label} ${viewport.width}x${viewport.height}: memory draft, Home, signature, simulated submit and reset`,{skip:live&&label!=='current',timeout:45000},async()=>{
  const h=await setup({viewport});try{
   if(missions)await h.page.evaluate(ids=>{practiceRuntime.config.competition.settings.enabledMissions=ids;},missions);
-  assert.match(await h.page.title(),/V1\.0\.1/);
+  assert.match(await h.page.title(),/V1\.0\.2/);
   await h.login('rma','1234');await h.next();await h.open();
   await h.frame().locator('.mission-m7').click();await h.frame().locator('[data-m7-tire-count="1"]').click();await h.frame().locator('#dashboardMissionBack').click();await h.frame().locator('[data-dashboard-view="summary"]').click();
   const total=h.frame().locator('#summaryScoreTotal'),expected=`50 / ${maximum} pts`;

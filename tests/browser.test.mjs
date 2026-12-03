@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {mkdir,writeFile} from 'node:fs/promises';
 import {setup} from '../scripts/browser-fixture.mjs';
-import {calculateScore} from '../vendor/accepted/r4m-advanced/scoring.js';
+import {calculateScore} from '../practice/m4-authority/scoring.js';
 import {practicePassword} from '../practice/settings.js';
 const out='evidence/browser';await mkdir(out,{recursive:true});const measurements=[];
 const state=h=>h.frame().evaluate(()=>window.__practiceInspect());

@@ -1,5 +1,5 @@
 {
-  "phase": "PRACTICE-V1.0.1-DYNAMIC-MAX",
+  "phase": "PRACTICE-V1.0.2-M4-CORRECTION",
   "ownerAcceptance": "PASS",
   "publicationAuthorized": true,
   "repository": "codepada/r4m-advanced-judge-practice",
@@ -10,7 +10,7 @@
   "thirdPartyNotices": "Apache-2.0 copy and original PDF.js headers retained",
   "privacyGatePassed": true,
   "hold": "RELEASED",
-  "release": "practice-v1.0.1",
+  "release": "practice-v1.0.2",
   "desktopReleaseAcceptance": "PASS",
   "practiceV101PhysicalAcceptance": "PENDING",
   "maximumAuthorityCommit": "452b800c3554d8c1a10db3ad4a6d4541710e3feb",
@@ -20,14 +20,24 @@
     "rosterStructure": "86 synthetic names; approved table/order/category/assignment structure preserved",
     "unit": "34/34 PASS",
     "localBrowser": "25/25 PASS after table fixture expectation update",
-    "license": "Full PDF.js Apache-2.0 license included"
+    "license": "Full PDF.js Apache-2.0 license included",
+    "practiceV101Gates": {
+      "authorityUnit": "4/4 PASS",
+      "memoryRuntimeRegression": "14/14 PASS",
+      "localBrowser": "18/18 PASS (5 dynamic + 12 relevant existing + 1 refresh/tab isolation)",
+      "acceptedVendorHashes": "85/85 unchanged",
+      "roster": "86 synthetic teams, 8 judges, Areas A-H; source fixture unchanged",
+      "publicationScope": "Existing approved logos/images/manuals/licenses plus generated Desktop display metadata; no real roster"
+    }
   },
   "gates": {
-    "authorityUnit": "4/4 PASS",
-    "memoryRuntimeRegression": "14/14 PASS",
-    "localBrowser": "18/18 PASS (5 dynamic + 12 relevant existing + 1 refresh/tab isolation)",
+    "M4OwnerCases": "13/13 PASS;675 valid independent combinations",
+    "localBrowser": "8/8 PASS: M4 both orientations and dynamic maximum",
+    "workflowRegression": "10/10 PASS: eight logins, Option B, tab/refresh/reset isolation",
     "acceptedVendorHashes": "85/85 unchanged",
-    "roster": "86 synthetic teams, 8 judges, Areas A-H; source fixture unchanged",
-    "publicationScope": "Existing approved logos/images/manuals/licenses plus generated Desktop display metadata; no real roster"
-  }
+    "privacy": "Synthetic roster unchanged; public artifact gate required before push"
+  },
+  "desktopM4OwnerPhysicalAcceptance": "PASS",
+  "desktopM4AuthorityCommit": "1ec49a246b6eea05ac3ea51acca650b403a02a1f",
+  "practiceV102PhysicalAcceptance": "PENDING"
 }

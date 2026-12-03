@@ -1,4 +1,4 @@
-import {practiceStorage,practiceRequest} from '/r4m-advanced-judge-practice/practice/bridge.js?practice=1.0.1';
+import {practiceStorage,practiceRequest} from '/r4m-advanced-judge-practice/practice/bridge.js?practice=1.0.2';
 const localStorage=practiceStorage,sessionStorage=practiceStorage;
 // Unacknowledged submissions retain their identity across retries and reloads.
 // This is a manual-retry journal, not an automatic offline submission queue.

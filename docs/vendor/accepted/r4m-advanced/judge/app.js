@@ -1,22 +1,22 @@
-import {practiceStorage,practiceRequest} from '/r4m-advanced-judge-practice/practice/bridge.js?practice=1.0.1';
+import {practiceStorage,practiceRequest} from '/r4m-advanced-judge-practice/practice/bridge.js?practice=1.0.2';
 const localStorage=practiceStorage,sessionStorage=practiceStorage;
-import {activeMaximumScoreContext,resumedMaximumScoreContext,summaryMaximumScoreText} from '../../../../practice/maximum-score.js?practice=1.0.1';
-import {presentRegistration,registrationRow,schoolName,registrationIdentity,presentRegistrationHeader} from '../registration.js?practice=1.0.1';
-import { R4MResetClient } from '../reset-generation.js?practice=1.0.1';
+import {activeMaximumScoreContext,resumedMaximumScoreContext,summaryMaximumScoreText} from '../../../../practice/maximum-score.js?practice=1.0.2';
+import {presentRegistration,registrationRow,schoolName,registrationIdentity,presentRegistrationHeader} from '../registration.js?practice=1.0.2';
+import { R4MResetClient } from '../reset-generation.js?practice=1.0.2';
 const resetClient = new R4MResetClient();
-import { readTeamRunLottery } from '../lottery-authority.js?practice=1.0.1';
-import { CALCULATORS, MAX_TOTAL_SCORE, MISSION_MAX, MODULE_ID, RULE_VERSION, calculateScore, transitionM4VehicleCount } from '../scoring.js?v=r4m-advanced-no-confirm-v2&practice=1.0.1';
-import { R4MDraftLifecycle, r4mDraftContent } from './draft-lifecycle.js?practice=1.0.1';
-import { pendingM2Reviews, m2ReviewNames } from './review-guidance.js?practice=1.0.1';
-import { validateOfficialEditBaseline, inspectOfficialCorrectionDrafts, officialBaselineAssessment, officialCorrectionError, officialCorrectionReview, officialCorrectionChanged } from './official-edit.js?practice=1.0.1';
+import { readTeamRunLottery } from '../lottery-authority.js?practice=1.0.2';
+import { CALCULATORS, MAX_TOTAL_SCORE, MISSION_MAX, MODULE_ID, RULE_VERSION, calculateScore, transitionM4VehicleCount, M4_SCORING_MODEL_REVISION, assertCurrentM4ScoringModel } from '../scoring.js?v=r4m-advanced-no-confirm-v2&practice=1.0.2';
+import { R4MDraftLifecycle, r4mDraftContent } from './draft-lifecycle.js?practice=1.0.2';
+import { pendingM2Reviews, m2ReviewNames } from './review-guidance.js?practice=1.0.2';
+import { validateOfficialEditBaseline, inspectOfficialCorrectionDrafts, officialBaselineAssessment, officialCorrectionError, officialCorrectionReview, officialCorrectionChanged } from './official-edit.js?practice=1.0.2';
 import { CarLotteryLocalDraft, carLotteryDraftIdentity, normalizeCarLotteryAssessment,
-  initialCarLotteryAssessment, changeCarLotteryAssessment, colorPassLimit, confirmCarLotteryCount } from './car-lottery-draft.js?practice=1.0.1';
-import { beginSubmissionEdit, prepareSubmission, confirmSubmission, retireRejectedSubmission } from '../../submission-retry.js?practice=1.0.1';
+  initialCarLotteryAssessment, changeCarLotteryAssessment, colorPassLimit, confirmCarLotteryCount } from './car-lottery-draft.js?practice=1.0.2';
+import { beginSubmissionEdit, prepareSubmission, confirmSubmission, retireRejectedSubmission } from '../../submission-retry.js?practice=1.0.2';
 import { assertR4MSamePendingSubmission, beginR4MSubmissionRecovery, getR4MRecoveryOperation,
   recordR4MRecoveryOperation, getR4MRecoveryResponse, recordR4MRecoveryResponse,
   validateR4MCommitReadback, r4mSha256Hex, resolveRejectedR4MSubmission, pendingR4MSubmission, recoverPendingR4MSubmission, r4mRecoveryEqual,
-  clearR4MSubmissionRecovery } from './submission-recovery.js?practice=1.0.1';
-import { assignmentConfirmationKey, showJudgeAssignmentConfirmation } from '../../judge/assignment-confirmation.js?v=judge-assignment-v1&practice=1.0.1';
+  clearR4MSubmissionRecovery } from './submission-recovery.js?practice=1.0.2';
+import { assignmentConfirmationKey, showJudgeAssignmentConfirmation } from '../../judge/assignment-confirmation.js?v=judge-assignment-v1&practice=1.0.2';
 
 const $ = (id) => document.getElementById(id);
 const dashboardSummaryView = $('dashboardSummaryView');
@@ -1239,17 +1239,11 @@ function m4DraftIsInvalid() {
 function m4ChoiceDisabled(key, value, input = state.rawInput.missions?.M4 || {}) {
   if (state.scoreViewOnly) return true;
   if (key === 'vehicleCount') return false;
-  const vehicleCountValue = Number(input.vehicleCount);
-  const selectedVehicleCount = Number.isInteger(vehicleCountValue) && vehicleCountValue >= 0 && vehicleCountValue <= 2 ? vehicleCountValue : 0;
-  const vehicleNumber = key.startsWith('vehicle1') ? 1 : 2;
-  if (vehicleNumber > selectedVehicleCount) return true;
   const color = key.endsWith('BlackPassengers') ? 'BlackPassengers' : 'WhitePassengers';
   const pair = color === 'BlackPassengers'
     ? ['vehicle1BlackPassengers', 'vehicle2BlackPassengers']
     : ['vehicle1WhitePassengers', 'vehicle2WhitePassengers'];
   const count = (candidate) => {
-    const candidateVehicle = candidate.startsWith('vehicle1') ? 1 : 2;
-    if (candidateVehicle > selectedVehicleCount) return 0;
     const number = Number(input[candidate]);
     return Number.isInteger(number) && number >= 0 && number <= 4 ? number : 0;
   };
@@ -1267,11 +1261,7 @@ function m4ChoiceButtons(key, maximum, input, label, describedBy = '') {
   group.setAttribute('aria-label', label);
   if (describedBy) group.setAttribute('aria-describedby', describedBy);
   const rawValue = input[key];
-  const vehicleNumber = key.startsWith('vehicle1') ? 1 : key.startsWith('vehicle2') ? 2 : null;
-  const vehicleCountValue = Number(input.vehicleCount);
-  const selectedVehicleCount = Number.isInteger(vehicleCountValue) && vehicleCountValue >= 0 && vehicleCountValue <= 2 ? vehicleCountValue : 0;
-  const unavailable = vehicleNumber !== null && vehicleNumber > selectedVehicleCount;
-  const hasExplicitValue = unavailable || (Object.hasOwn(input, key) && Number.isInteger(Number(rawValue)));
+  const hasExplicitValue = Object.hasOwn(input, key) && Number.isInteger(Number(rawValue));
   for (let value = 0; value <= maximum; value += 1) {
     const button = document.createElement('button');
     button.type = 'button';
@@ -1279,7 +1269,7 @@ function m4ChoiceButtons(key, maximum, input, label, describedBy = '') {
     button.textContent = String(value);
     button.dataset.m4Choice = key;
     button.dataset.m4Value = String(value);
-    const selected = hasExplicitValue && Number(unavailable ? 0 : rawValue) === value;
+    const selected = hasExplicitValue && Number(rawValue) === value;
     button.classList.toggle('selected', selected);
     button.setAttribute('aria-pressed', String(selected));
     button.disabled = m4ChoiceDisabled(key, value, input);
@@ -1374,10 +1364,8 @@ function renderM4Dashboard() {
     { number: 2, blackKey: 'vehicle2BlackPassengers', whiteKey: 'vehicle2WhitePassengers' }
   ].map(({ number, blackKey, whiteKey }) => {
     const card = document.createElement('section');
-    const rawVehicleCount = Number(input.vehicleCount);
-    const vehicleCount = Number.isInteger(rawVehicleCount) && rawVehicleCount >= 0 && rawVehicleCount <= 2 ? rawVehicleCount : 0;
-    card.className = `m4-dashboard-card m4-vehicle-card m4-vehicle-${number}${number > vehicleCount ? ' is-disabled' : ''}`;
-    card.setAttribute('aria-disabled', String(number > vehicleCount || state.scoreViewOnly));
+    card.className = `m4-dashboard-card m4-vehicle-card m4-vehicle-${number}`;
+    card.setAttribute('aria-disabled', String(state.scoreViewOnly));
     const vehicleTitle = document.createElement('h3');
     vehicleTitle.textContent = `Vehicle ${number}`;
     const vehicleImage = document.createElement('img');
@@ -2809,6 +2797,20 @@ function correctionSubmissionBlocker() {
   return null;
 }
 
+function zeroScoreCorrectionInput() {
+  const missions = calculateScore({ missions: { M4: { m4ScoringModelRevision: M4_SCORING_MODEL_REVISION,
+    vehicleCount: 0, vehicle1BlackPassengers: 0, vehicle1WhitePassengers: 0,
+    vehicle2BlackPassengers: 0, vehicle2WhitePassengers: 0 } } }).calculated.missions;
+  return { missions, penalties: defaultPenalties(), completionTimeSeconds: 0, totalRobotWeight: 0, studentSignature: null };
+}
+
+function m4ScoringReviewBlocker() {
+  try { if (state.team && pendingR4MSubmission(submissionScope())) return null; }
+  catch { return 'Previous submission recovery cannot be read. Reload without clearing device data.'; }
+  try { assertCurrentM4ScoringModel(state.rawInput); return null; }
+  catch { return 'Review Mission 4 using its existing vehicle/passenger controls before submitting. Saved values are preserved.'; }
+}
+
 function updateDashboardSubmitState() {
   const button = $('dashboardSubmitButton');
   const restriction = $('dashboardSubmitRestriction');
@@ -2817,7 +2819,7 @@ function updateDashboardSubmitState() {
   const signaturePresent = typeof state.rawInput.studentSignature === 'string'
     && state.rawInput.studentSignature.startsWith('data:image/png;base64,');
   const acknowledged = signaturePresent;
-  const correctionBlocker = correctionSubmissionBlocker();
+  const correctionBlocker = m4ScoringReviewBlocker() || correctionSubmissionBlocker();
   const available = Boolean(state.team && !state.scoreViewOnly);
   button.hidden = !available;
   const lotteryAvailable = !state.lottery?.error && Boolean(carLotteryDrawId());
@@ -3523,7 +3525,9 @@ async function loadScorePayload(team, { includeDraft = true, selectionGeneration
     const correction = inspectOfficialCorrectionDrafts(submittedScore.submissionId, raw, local.record, serverDraft, baseline.operationType, { identity, checks: baseline.carLotteryChecks, lifecycle });
     state.officialEditRaw = structuredClone(raw);
     state.resumedCarLotteryReview = correction.assessment || null;
-    state.rawInput = correction.rawInput || raw;
+    // Retain the stable empty Official baseline and any existing correction proof.
+    // Only a newly opened ZERO_SCORE correction has no historical M4 input to review.
+    state.rawInput = correction.rawInput || (zeroScore && correction.status === 'NEW' ? zeroScoreCorrectionInput() : raw);
     state.localDraftVersion = local.record?.localVersion || 0;
     state.draftLifecycle = lifecycle;
     state.revision = lifecycle.revision;
@@ -3538,14 +3542,15 @@ async function loadScorePayload(team, { includeDraft = true, selectionGeneration
   const correctionMatches = record => Boolean(submittedScore?.submissionId && record?.correctionBaseSubmissionId === submittedScore.submissionId);
   const mayRestore = !submittedScore?.payload || correctionMatches(local.record);
   const selection = mayRestore ? lifecycle.restore(local.record) : 'server';
-  const maximumActorScope={userId:state.user.id,sessionId:state.session.id,resetGeneration:resetClient.identity?.generation};
-  state.summaryMaximumContext=local.error||lifecycle.conflict?null
-    :!serverDraft&&!local.record?activeMaximumScoreContext(state.competition,team.id,maximumActorScope)
-    :resumedMaximumScoreContext(state.competition,team.id,local.record,selection,maximumActorScope);
+  const maximumActorScope = { userId: state.user.id, sessionId: state.session.id,
+    resetGeneration: resetClient.identity?.generation };
+  state.summaryMaximumContext = local.error || lifecycle.conflict ? null
+    : !serverDraft && !local.record ? activeMaximumScoreContext(state.competition, team.id, maximumActorScope)
+    : resumedMaximumScoreContext(state.competition, team.id, local.record, selection, maximumActorScope);
   // ZERO_SCORE has no scored-input/evidence snapshot. Build only an in-memory
   // editing baseline from the existing model; keep the server receipt intact.
   state.rawInput = zeroScore
-    ? { missions: calculateScore().calculated.missions, penalties: defaultPenalties(), completionTimeSeconds: 0, totalRobotWeight: 0, studentSignature: null }
+    ? zeroScoreCorrectionInput()
     : structuredClone(submittedScore?.payload?.rawInput || { missions: {}, penalties: defaultPenalties(), completionTimeSeconds: 0, totalRobotWeight: 0 });
   if (zeroScore) state.carLotteryChecks = Array(9).fill('UNASSESSED');
   state.draftLifecycle = lifecycle;
@@ -3589,6 +3594,8 @@ async function loadScorePayload(team, { includeDraft = true, selectionGeneration
   lifecycle.emptyContent = !serverDraft && (!local.record
     || (local.record.serverSyncStatus === 'synced' && local.record.serverRevision === 0))
     ? r4mDraftContent({ rawInput: state.rawInput }) : null;
+  // Unbound legacy/server-only drafts remain unknown; newly created local drafts
+  // retain their verified display provenance across Home/re-entry/reload.
   return submittedScore;
 }
 
@@ -4973,7 +4980,7 @@ function m3ScoreBreakdown(result) {
 }
 
 function m4ScoreBreakdown(result) {
-  const passengerScore = (count) => Math.min(count, 4) * 20 - Math.max(count - 4, 0) * 20;
+  const passengerScore = (count) => (result.m4ScoringModelRevision === M4_SCORING_MODEL_REVISION ? count : Math.min(count, 4)) * 20 - Math.max(count - 4, 0) * 20;
   const rows = [
     ['Electric Vehicles', result.vehicleCount * 20],
     ['Vehicle 1 passengers.', passengerScore(result.vehicle1Passengers)],
@@ -5511,6 +5518,8 @@ function submissionScope() {
 
 async function submitScore() {
   if (state.submitting || state.scoreViewOnly || !state.team) return;
+  const m4Review = m4ScoringReviewBlocker();
+  if (m4Review) { $('submitState').className = 'error'; $('submitState').textContent = m4Review; return; }
   if (state.lottery?.error || !carLotteryDrawId()) {
     $('submitState').className = 'error';
     $('submitState').textContent = 'Car Lottery is unavailable. Return to Team List and reopen, or ask Admin/Printer to check the draw.';
@@ -5900,9 +5909,11 @@ $('dashboardM4View').addEventListener('click', (event) => {
   const baseInput = isNewDraft
     ? { vehicleCount: 0, vehicle1BlackPassengers: 0, vehicle1WhitePassengers: 0, vehicle2BlackPassengers: 0, vehicle2WhitePassengers: 0 }
     : current;
+  // An existing scoring control is the explicit review action; no extra confirmation UI.
+  const reviewedInput = { ...baseInput, m4ScoringModelRevision: M4_SCORING_MODEL_REVISION };
   const nextInput = key === 'vehicleCount'
-    ? transitionM4VehicleCount(baseInput, value)
-    : { ...baseInput, [key]: value };
+    ? transitionM4VehicleCount(reviewedInput, value)
+    : { ...reviewedInput, [key]: value };
   nextInput.confirmed = true;
   const validation = m4DraftValidation(nextInput);
   state.rawInput.missions.M4 = validation.valid

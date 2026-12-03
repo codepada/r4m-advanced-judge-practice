@@ -2,13 +2,13 @@ import test,{after} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync,writeFileSync} from 'node:fs';
 import {PracticeRuntime,MemoryStorage,ACK_STATEMENT} from '../practice/runtime.js';
-import {calculateScore} from '../vendor/accepted/r4m-advanced/scoring.js';
+import {calculateScore} from '../practice/m4-authority/scoring.js';
 import {reviewAssessment,changeCarLotteryAssessment,confirmCarLotteryCount} from '../vendor/accepted/r4m-advanced/judge/car-lottery-draft.js';
 import {practicePassword} from '../practice/settings.js';
 const config=JSON.parse(readFileSync(new URL('../practice/synthetic-config.json',import.meta.url)));
 const runtimes=[];
 const PNG='iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a6WsAAAAASUVORK5CYII=';
-const raw=()=>({missions:{M2:{red2FCount:1,green3FCount:1,blue4FCount:1},M4:{vehicleCount:1,vehicle1BlackPassengers:2,vehicle1WhitePassengers:1,vehicle2BlackPassengers:0,vehicle2WhitePassengers:0},M7:{tireCount:3},M9:{paperCount:2},M11:{bikeCount:2}},penalties:{platformExtensionCount:0,unauthorizedRobotHandlingViolations:2,fieldDamageCount:1,accessRestriction:false,interference:false,propertyViolation:false},completionTimeSeconds:10.44,totalRobotWeight:null,studentSignature:'data:image/png;base64,'+PNG});
+const raw=()=>({missions:{M2:{red2FCount:1,green3FCount:1,blue4FCount:1},M4:{m4ScoringModelRevision:2,vehicleCount:1,vehicle1BlackPassengers:2,vehicle1WhitePassengers:1,vehicle2BlackPassengers:0,vehicle2WhitePassengers:0},M7:{tireCount:3},M9:{paperCount:2},M11:{bikeCount:2}},penalties:{platformExtensionCount:0,unauthorizedRobotHandlingViolations:2,fieldDamageCount:1,accessRestriction:false,interference:false,propertyViolation:false},completionTimeSeconds:10.44,totalRobotWeight:null,studentSignature:'data:image/png;base64,'+PNG});
 async function fixture(id='rma'){
  const r=new PracticeRuntime(config);runtimes.push(r);await r.request('/api/auth/login',{method:'POST',body:{judgeId:id,pin:practicePassword}});
  const headers={'x-r4m-reset-generation':String(r.generation),'x-r4m-competition-id':config.competition.id};

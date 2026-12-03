@@ -1,0 +1,24 @@
+import assert from 'node:assert/strict';
+import {readFile,writeFile} from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {resolve} from 'node:path';
+import {pathToFileURL} from 'node:url';
+import {adaptDynamicMaximum} from './dynamic-maximum-adapter.mjs';
+const desktop=process.env.DESKTOP_M4_SOURCE_ROOT;assert(desktop,'Set DESKTOP_M4_SOURCE_ROOT to the accepted Desktop M4 release source');
+const {default:ts}=await import(pathToFileURL(resolve(desktop,'node_modules/typescript/lib/typescript.js')).href);
+const commit='1ec49a246b6eea05ac3ea51acca650b403a02a1f';
+const source=p=>execFileSync('git',['show',commit+':'+p],{cwd:desktop,encoding:'utf8'});
+const sha=s=>createHash('sha256').update(s).digest('hex');
+const original=adaptDynamicMaximum(await readFile('vendor/accepted/r4m-advanced/judge/app.js','utf8'),'/r4m-advanced-judge-practice/'),accepted=source('web/r4m-advanced/judge/app.js');
+function fn(text,name){const ast=ts.createSourceFile('app.js',text,ts.ScriptTarget.Latest,true,ts.ScriptKind.JS),nodes=ast.statements.filter(n=>ts.isFunctionDeclaration(n)&&n.name?.text===name);assert.equal(nodes.length,1,name);return nodes[0].getText(ast);}
+const names=['m4ChoiceDisabled','m4ChoiceButtons','renderM4Dashboard','m4ScoreBreakdown','loadScorePayload','updateDashboardSubmitState','submitScore'];
+const replacements=names.map(name=>({name,before:fn(original,name),after:fn(accepted,name)}));
+const imports=text=>text.split('\n').find(l=>l.startsWith('import { CALCULATORS,'));replacements.push({name:'M4 imports',before:imports(original),after:imports(accepted)});
+const handler=text=>text.slice(text.indexOf("$('dashboardM4View').addEventListener('click'"),text.indexOf("$('dashboardM5View').addEventListener('click'"));replacements.push({name:'M4 choice handler',before:handler(original),after:handler(accepted)});
+const additions=['zeroScoreCorrectionInput','m4ScoringReviewBlocker'].map(n=>fn(accepted,n)).join('\n\n');
+const scorer=source('web/r4m-advanced/scoring.js'),correction="import {calculateScore} from './scoring.js';\n"+fn(source('web/r4m-advanced/judge/official-edit.js'),'officialCorrectionChanged')+'\n';
+await writeFile('practice/m4-authority/scoring.js',scorer);await writeFile('practice/m4-authority/correction.js',correction);
+const contract={desktopCommit:commit,desktopScorerSha256:sha(scorer),desktopJudgeSha256:sha(accepted),correctionSha256:sha(correction),replacements,additions};await writeFile('scripts/m4-adaptation-contract.json',JSON.stringify(contract,null,2)+'\n');
+await writeFile('practice/m4-authority.json',JSON.stringify({desktopCommit:commit,m4ScoringModelRevision:2,scorerSha256:sha(scorer),correctionSha256:sha(correction),source:'Accepted Desktop V1.0.4 browser implementation',limitation:'Overload uses entered qualifying passenger counts only; additional unentered passengers cannot be represented.'},null,2)+'\n');
+console.log('Generated exact Desktop M4 authority and bounded Judge function replacements');

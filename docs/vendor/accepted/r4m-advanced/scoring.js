@@ -169,6 +169,10 @@ export function transitionM4VehicleCount(input = {}, nextVehicleCount) {
   const vehicleCount = integer(nextVehicleCount, 0, 2, 'M4_VEHICLE_COUNT');
   const previousVehicleCount = Number.isInteger(Number(input.vehicleCount)) ? Number(input.vehicleCount) : 0;
   const next = { ...input, vehicleCount };
+  if (input.m4ScoringModelRevision === 2) {
+    for (const field of [...M4_DERIVED_FIELDS, 'vehiclePoints', 'passengerPoints']) delete next[field];
+    return next;
+  }
   if (M4_PASSENGER_FIELDS.every(field => Object.hasOwn(input, field))) {
     for (const field of M4_DERIVED_FIELDS) delete next[field];
   }
@@ -182,7 +186,7 @@ export function transitionM4VehicleCount(input = {}, nextVehicleCount) {
   return next;
 }
 
-export function calculateM4(input = {}) {
+export function calculateM4Legacy(input = {}) {
   const vehicleCount = integer(input.vehicleCount, 0, 2, 'M4_VEHICLE_COUNT');
   const passengerKeys = [
     ['vehicle1BlackPassengers', 'M4_VEHICLE_1_BLACK_PASSENGERS'],
@@ -238,6 +242,57 @@ export function calculateM4(input = {}) {
     hasPassengerOverload: overloadCount > 0, overloadCount, excessPassengerCount: overloadCount,
     baseScore, bonusScore, penalty, excessPassengerPenalty: penalty, netScore, finalScore: netScore, confirmed: true
   };
+}
+
+/** Explicit mission-local contract revision. Unmarked historical inputs retain legacy semantics. */
+export const M4_SCORING_MODEL_REVISION = 2;
+
+export function assertCurrentM4ScoringModel(rawInput) {
+  const input = rawInput?.missions?.M4;
+  if (input == null || (typeof input === 'object' && !Array.isArray(input) && Object.keys(input).length === 0)) return;
+  if (input.m4ScoringModelRevision !== M4_SCORING_MODEL_REVISION) throw new Error('INVALID_M4_SCORING_MODEL_REVIEW_REQUIRED');
+}
+
+export function calculateM4(input = {}) {
+  if (input.m4ScoringModelRevision === undefined) return calculateM4Legacy(input);
+  if (input.m4ScoringModelRevision !== M4_SCORING_MODEL_REVISION) throw new Error('INVALID_M4_SCORING_MODEL_REVISION');
+  const vehicleCount = integer(input.vehicleCount, 0, 2, 'M4_VEHICLE_COUNT');
+  if (!M4_PASSENGER_FIELDS.every(field => Object.hasOwn(input, field))) throw new Error('INVALID_M4_COLOR_COUNTS_REQUIRED');
+  const values = M4_PASSENGER_FIELDS.map(field => {
+    if (input[field] == null) throw new Error('INVALID_M4_COLOR_COUNTS_REQUIRED');
+    return integer(input[field], 0, 4, 'M4_PASSENGER_COUNT');
+  });
+  const [vehicle1BlackPassengers, vehicle1WhitePassengers, vehicle2BlackPassengers, vehicle2WhitePassengers] = values;
+  const blackPassengers = vehicle1BlackPassengers + vehicle2BlackPassengers;
+  const whitePassengers = vehicle1WhitePassengers + vehicle2WhitePassengers;
+  if (blackPassengers > 4) throw new Error('INVALID_M4_BLACK_PASSENGER_TOTAL');
+  if (whitePassengers > 4) throw new Error('INVALID_M4_WHITE_PASSENGER_TOTAL');
+  const totalPassengers = blackPassengers + whitePassengers;
+  if (totalPassengers > 8) throw new Error('INVALID_M4_TOTAL_PASSENGERS');
+  const vehicle1PassengerLoad = vehicle1BlackPassengers + vehicle1WhitePassengers;
+  const vehicle2PassengerLoad = vehicle2BlackPassengers + vehicle2WhitePassengers;
+  const colorSeparatedCorrectly = totalPassengers === 8 && (
+    (vehicle1BlackPassengers === 4 && vehicle1WhitePassengers === 0 && vehicle2BlackPassengers === 0 && vehicle2WhitePassengers === 4)
+    || (vehicle1BlackPassengers === 0 && vehicle1WhitePassengers === 4 && vehicle2BlackPassengers === 4 && vehicle2WhitePassengers === 0));
+  const vehiclePoints = vehicleCount * 20;
+  const passengerPoints = totalPassengers * 20;
+  const baseScore = vehiclePoints + passengerPoints;
+  const bonusScore = vehicleCount === 2 && colorSeparatedCorrectly ? 100 : 0;
+  const overloadCount = Math.max(0, vehicle1PassengerLoad - 4) + Math.max(0, vehicle2PassengerLoad - 4);
+  const penalty = overloadCount * 20;
+  const netScore = Math.max(0, baseScore + bonusScore - penalty);
+  // Preserve publisher references only for exact table configurations. No invented Item 16+.
+  const item = bonusScore ? 15 : vehicleCount === 2 ? (totalPassengers ? 6 + totalPassengers : 2)
+    : vehicleCount === 1 && vehicle2PassengerLoad === 0 && totalPassengers <= 4 ? (totalPassengers ? 2 + totalPassengers : 1) : null;
+  const selectedItem = item === null ? null : { item, baseScore, bonusScore, score: baseScore + bonusScore };
+  return { mission: 'M4', m4ScoringModelRevision: M4_SCORING_MODEL_REVISION, vehicleCount,
+    vehicle1BlackPassengers, vehicle1WhitePassengers, vehicle2BlackPassengers, vehicle2WhitePassengers,
+    vehicle1Passengers: vehicle1PassengerLoad, vehicle2Passengers: vehicle2PassengerLoad,
+    blackPassengers, whitePassengers, totalPassengers, scoredPassengerCount: totalPassengers,
+    vehicle1PassengerLoad, vehicle2PassengerLoad, selectedItem, colorSeparatedCorrectly,
+    hasPassengerOverload: overloadCount > 0, overloadCount, excessPassengerCount: overloadCount,
+    vehiclePoints, passengerPoints, baseScore, bonusScore, penalty, excessPassengerPenalty: penalty,
+    netScore, finalScore: netScore, confirmed: true };
 }
 
 export function calculateM5(input = {}) {
